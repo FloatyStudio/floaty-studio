@@ -1,0 +1,1925 @@
+```
+
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FLOATY Studio – indywidualne lekcje języka angielskiego online dla młodzieży i dorosłych. Find your voice.">
+  <title>FLOATY Studio | Find Your Voice</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --cream: #F7F5F0;
+      --beige: #E9DFD0;
+      --navy: #172B49;
+      --text: #383A3D;
+      --muted: #77736D;
+      --white: #FFFFFF;
+      --serif: "DM Serif Display", Georgia, serif;
+      --sans: "Manrope", Arial, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--cream);
+      color: var(--text);
+      font-family: var(--sans);
+      line-height: 1.75;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input, select, textarea {
+      font: inherit;
+    }
+
+    .container {
+      width: min(1160px, 88%);
+      margin: 0 auto;
+    }
+
+    .eyebrow {
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+    }
+
+    h1, h2, h3 {
+      color: var(--navy);
+      font-weight: 400;
+    }
+
+    h1, h2 {
+      font-family: var(--serif);
+      line-height: 1.15;
+    }
+
+    h2 {
+      font-size: clamp(36px, 5vw, 58px);
+    }
+
+    .section {
+      padding: 110px 0;
+    }
+
+    .section-intro {
+      max-width: 700px;
+      margin: 18px 0 48px;
+      color: var(--muted);
+    }
+
+    .button {
+      display: inline-block;
+      padding: 15px 28px;
+      background: var(--navy);
+      color: var(--white);
+      border: 1px solid var(--navy);
+      border-radius: 2px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      transition: .25s ease;
+    }
+
+    .button:hover {
+      background: transparent;
+      color: var(--navy);
+    }
+
+    /* NAVIGATION */
+
+    header {
+      background: var(--cream);
+      border-bottom: 1px solid rgba(23,43,73,.08);
+    }
+
+    .navigation {
+      min-height: 88px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 25px;
+    }
+
+    .logo {
+      color: var(--navy);
+      font-family: var(--serif);
+      font-size: 29px;
+      letter-spacing: 1px;
+      white-space: nowrap;
+    }
+
+    .logo span {
+      display: block;
+      margin-top: -9px;
+      font-family: var(--sans);
+      font-size: 9px;
+      letter-spacing: 5px;
+      text-align: center;
+    }
+
+    nav {
+      display: flex;
+      gap: 30px;
+    }
+
+    nav a {
+      color: var(--navy);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 1.3px;
+    }
+
+    nav a:hover {
+      opacity: .55;
+    }
+
+    /* HERO */
+
+    .hero {
+      min-height: 650px;
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      align-items: center;
+      gap: 65px;
+      padding: 75px 0;
+    }
+
+    .hero h1 {
+      margin: 20px 0 10px;
+      font-size: clamp(55px, 7vw, 88px);
+      letter-spacing: -2px;
+    }
+
+    .hero-subtitle {
+      color: var(--navy);
+      font-family: var(--serif);
+      font-size: clamp(23px, 3vw, 32px);
+    }
+
+    .hero-tagline {
+      margin-top: 24px;
+      color: var(--navy);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    .hero-description {
+      max-width: 500px;
+      margin: 18px 0 30px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .photo-placeholder {
+      min-height: 480px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+      background: var(--beige);
+      color: var(--navy);
+      text-align: center;
+      padding: 30px;
+    }
+
+    .photo-placeholder span {
+      font-size: 11px;
+      letter-spacing: 2px;
+    }
+
+    /* WHY FLOATY */
+
+    .why {
+      background: var(--white);
+    }
+
+    .why-heading {
+      margin-bottom: 16px;
+    }
+
+    .pillars {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    .pillar {
+      min-height: 205px;
+      padding: 32px;
+      background: var(--cream);
+    }
+
+    .pillar:nth-child(2),
+    .pillar:nth-child(3) {
+      background: var(--beige);
+    }
+
+    .pillar-number {
+      color: var(--muted);
+      font-family: var(--serif);
+      font-size: 29px;
+    }
+
+    .pillar h3 {
+      margin: 8px 0 10px;
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    .pillar p {
+      font-size: 13px;
+    }
+
+    /* PROGRAMMES */
+
+    .programmes {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+      margin-top: 45px;
+    }
+
+    .programme {
+      padding: 35px;
+      background: var(--white);
+      border: 1px solid rgba(23,43,73,.08);
+    }
+
+    .programme-number {
+      color: var(--muted);
+      font-family: var(--serif);
+      font-size: 28px;
+    }
+
+    .programme h3 {
+      margin: 12px 0 5px;
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: .5px;
+    }
+
+    .programme-type {
+      color: var(--muted);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 2px;
+    }
+
+    .programme p {
+      margin: 18px 0;
+      font-size: 13px;
+    }
+
+    .duration {
+      color: var(--navy);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    .offer-link {
+      margin-top: 38px;
+    }
+
+    /* ADULTS */
+
+    .adults {
+      background: var(--beige);
+    }
+
+    .adult-programmes {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-top: 45px;
+    }
+
+    .adult-card {
+      padding: 28px;
+      background: rgba(255,255,255,.65);
+    }
+
+    .adult-card h3 {
+      margin-bottom: 12px;
+      font-size: 21px;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    .adult-card p {
+      font-size: 13px;
+    }
+
+    /* MENTOR */
+
+    .mentor-layout {
+      display: grid;
+      grid-template-columns: 1fr .85fr;
+      align-items: center;
+      gap: 65px;
+    }
+
+    .mentor-copy h2 {
+      margin: 18px 0 25px;
+    }
+
+    .mentor-copy p {
+      margin-bottom: 18px;
+      font-size: 13px;
+    }
+
+    .mentor-quote {
+      margin-top: 28px;
+      color: var(--navy);
+      font-family: var(--serif);
+      font-size: 25px;
+      line-height: 1.45;
+    }
+
+    /* HOW IT WORKS */
+
+    .how {
+      background: var(--white);
+    }
+
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 25px;
+      margin: 50px 0;
+    }
+
+    .step {
+      padding-top: 20px;
+      border-top: 1px solid var(--beige);
+    }
+
+    .step-number {
+      color: var(--muted);
+      font-family: var(--serif);
+      font-size: 32px;
+    }
+
+    .step h3 {
+      margin: 12px 0;
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: .7px;
+    }
+
+    .step p {
+      font-size: 12px;
+    }
+
+    .how-closing {
+      padding: 30px;
+      background: var(--cream);
+      text-align: center;
+    }
+
+    .how-closing h3 {
+      font-family: var(--serif);
+      font-size: 27px;
+    }
+
+    .how-closing p {
+      margin-top: 8px;
+      font-size: 13px;
+    }
+
+    /* CONTACT */
+
+    .contact {
+      background: var(--navy);
+      color: var(--cream);
+    }
+
+    .contact h2,
+    .contact h3 {
+      color: var(--cream);
+    }
+
+    .contact-layout {
+      display: grid;
+      grid-template-columns: .8fr 1.2fr;
+      gap: 65px;
+    }
+
+    .contact-copy h2 {
+      margin: 18px 0;
+    }
+
+    .contact-copy p {
+      font-size: 13px;
+    }
+
+    .contact-details {
+      margin-top: 35px;
+    }
+
+    .contact-details p {
+      margin: 10px 0;
+    }
+
+    .contact-form {
+      padding: 35px;
+      background: var(--cream);
+      color: var(--text);
+    }
+
+    .contact-form h3 {
+      margin-bottom: 8px;
+      color: var(--navy);
+      font-family: var(--serif);
+      font-size: 29px;
+    }
+
+    .contact-form > p {
+      margin-bottom: 25px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .field {
+      margin-bottom: 17px;
+    }
+
+    .field label {
+      display: block;
+      margin-bottom: 7px;
+      color: var(--navy);
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      padding: 12px;
+      background: var(--white);
+      border: 1px solid #DCD8D0;
+      border-radius: 0;
+      color: var(--text);
+      font-size: 12px;
+    }
+
+    .field textarea {
+      min-height: 105px;
+      resize: vertical;
+    }
+
+    .consent {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      margin: 20px 0;
+      font-size: 10px;
+    }
+
+    .consent input {
+      margin-top: 5px;
+    }
+
+    .contact-form button {
+      width: 100%;
+      cursor: pointer;
+    }
+
+    /* FOOTER */
+
+    footer {
+      padding: 35px 0;
+      background: #102139;
+      color: var(--cream);
+      text-align: center;
+    }
+
+    footer .logo {
+      color: var(--cream);
+      display: inline-block;
+    }
+
+    footer p {
+      margin-top: 18px;
+      color: #C4C8CE;
+      font-size: 10px;
+    }
+
+    /* MOBILE */
+
+    @media (max-width: 760px) {
+      .container {
+        width: 90%;
+      }
+
+      .section {
+        padding: 75px 0;
+      }
+
+      .navigation {
+        min-height: 75px;
+        flex-direction: column;
+        justify-content: center;
+        padding: 15px 0;
+        gap: 16px;
+      }
+
+      nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px 20px;
+      }
+
+      nav a {
+        font-size: 9px;
+      }
+
+      .hero,
+      .mentor-layout,
+      .contact-layout {
+        grid-template-columns: 1fr;
+        gap: 35px;
+      }
+
+      .hero {
+        padding: 65px 0;
+      }
+
+      .hero h1 {
+        font-size: 58px;
+      }
+
+      .photo-placeholder {
+        min-height: 350px;
+      }
+
+      .pillars,
+      .programmes {
+        grid-template-columns: 1fr;
+      }
+
+      .adult-programmes {
+        grid-template-columns: 1fr;
+      }
+
+      .steps {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px 20px;
+      }
+
+      .contact-form {
+        padding: 25px 20px;
+      }
+    }
+
+    @media (max-width: 420px) {
+      .steps {
+        grid-template-columns: 1fr;
+      }
+
+      .hero h1 {
+        font-size: 48px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="container navigation">
+      <a href="#home" class="logo">FLOATY<span>STUDIO</span></a>
+      <nav>
+        <a href="#why">O FLOATY</a>
+        <a href="#offer">OFERTA</a>
+        <a href="#mentor">O MNIE</a>
+        <a href="#contact">KONTAKT</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+<section class="floaty-hero" id="home">
+  <div class="floaty-hero-glow"></div>
+  <div class="floaty-hero-content">
+    <p class="floaty-hero-label">FLOATY STUDIO · ENGLISH WITH CONFIDENCE</p>
+    <h1>FIND YOUR VOICE</h1>
+    <p class="floaty-hero-tagline">Przestrzeń Twojego rozwoju!</p>
+    <p class="floaty-hero-description">Angielski dopasowany do Ciebie, Twoich potrzeb i celów. Indywidualne podejście, nauka w Twoim tempie i swoboda komunikacji.</p>
+    <div class="floaty-hero-actions">
+      <a class="floaty-hero-primary" href="#contact">UMÓW BEZPŁATNĄ ROZMOWĘ <span>↗</span></a>
+      <a class="floaty-hero-secondary" href="#offer">ZNAJDŹ SWÓJ KURS <span>↓</span></a>
+    </div>
+  </div>
+  <div class="floaty-hero-wave" aria-hidden="true">
+    <svg viewBox="0 0 1440 130" preserveAspectRatio="none">
+      <path d="M0,75 C350,-10 900,190 1440,45 L1440,130 L0,130 Z"/>
+    </svg>
+  </div>
+</section>
+
+<!-- WHY FLOATY -->
+    <section class="section why" id="why">
+      <div class="container">
+        <p class="eyebrow">WHY FLOATY?</p>
+        <h2 class="why-heading">Space to grow.<br>A way to be you.</h2>
+        <p class="section-intro">
+          W FLOATY nie ma jednego schematu nauki.
+          Jest Twoja droga, Twoje potrzeby i Twój potencjał.
+        </p>
+
+        <div class="pillars">
+          <article class="pillar">
+            <span class="pillar-number">01.</span>
+            <h3>YOU FIRST</h3>
+            <p>
+              Ty jesteś w centrum. Poznajemy Twoje potrzeby,
+              cele i mocne strony, a naukę dopasowujemy właśnie do Ciebie.
+            </p>
+          </article>
+
+          <article class="pillar">
+            <span class="pillar-number">02.</span>
+            <h3>YOUR PACE</h3>
+            <p>
+              Uczysz się we własnym tempie. Bez presji,
+              porównywania i obawy, że nie nadążasz.
+            </p>
+          </article>
+
+          <article class="pillar">
+            <span class="pillar-number">03.</span>
+            <h3>LEARN DIFFERENTLY</h3>
+            <p>
+              Odkrywasz język na różne sposoby. Korzystamy
+              z różnorodnych materiałów i metod, by nauka była
+              angażująca i skuteczna.
+            </p>
+          </article>
+
+          <article class="pillar">
+            <span class="pillar-number">04.</span>
+            <h3>SPEAK FREELY</h3>
+            <p>
+              Budujesz pewność siebie i odwagę, by mówić po
+              angielsku swobodnie, bez strachu przed błędami.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TEENS -->
+    <section class="section" id="offer">
+      <div class="container">
+        <p class="eyebrow">ENGLISH FOR TEENS</p>
+        <h2>Your goals. Your path.<br>Your progress.</h2>
+        <p class="section-intro">
+          Niezależnie od tego, czy chcesz rozwinąć angielski,
+          przygotować się do egzaminu czy poczuć większą swobodę
+          w komunikacji, znajdziemy sposób nauki dopasowany do Ciebie.
+        </p>
+
+        <div class="programmes">
+          <article class="programme">
+            <span class="programme-number">01.</span>
+            <h3>FIND YOUR VOICE</h3>
+            <span class="programme-type">GENERAL ENGLISH</span>
+            <p>
+              Angielski na Twoich zasadach. Rozwijasz wszystkie
+              umiejętności językowe, ze szczególnym naciskiem
+              na komunikację, pewność siebie i swobodę wypowiedzi.
+            </p>
+            <span class="duration">60 MIN</span>
+          </article>
+
+          <article class="programme">
+            <span class="programme-number">02.</span>
+            <h3>EXAM READY</h3>
+            <span class="programme-type">EGZAMIN ÓSMOKLASISTY</span>
+            <p>
+              Przygotowanie do egzaminu krok po kroku. Utrwalasz
+              materiał, rozwijasz umiejętności egzaminacyjne
+              i nabierasz pewności przed ważnym sprawdzianem.
+            </p>
+            <span class="duration">60 MIN</span>
+          </article>
+
+          <article class="programme">
+            <span class="programme-number">03.</span>
+            <h3>MATURA READY</h3>
+            <span class="programme-type">MATURA</span>
+            <p>
+              Kompleksowe przygotowanie do matury. Pracujesz nad
+              wymaganymi umiejętnościami, strategiami egzaminacyjnymi
+              i praktycznym wykorzystaniem języka.
+            </p>
+            <span class="duration">60 MIN</span>
+          </article>
+
+          <article class="programme">
+            <span class="programme-number">04.</span>
+            <h3>MATURA PLUS</h3>
+            <span class="programme-type">ROZSZERZONA MATURA</span>
+            <p>
+              Intensywniejsza praca nad językiem i przygotowaniem
+              do matury rozszerzonej. Więcej czasu na analizę,
+              argumentację i rozwijanie swobody wypowiedzi.
+            </p>
+            <span class="duration">75 MIN</span>
+          </article>
+        </div>
+
+        <div class="offer-link">
+          <a class="button" href="#contact">EXPLORE THE PROGRAMMES</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ADULTS -->
+    <section class="section adults">
+      <div class="container">
+        <p class="eyebrow">ENGLISH FOR ADULTS</p>
+        <h2>Make English<br>work for you.</h2>
+        <p class="section-intro">
+          Niezależnie od tego, czy chcesz swobodniej rozmawiać,
+          rozwijać angielski zawodowy, czy po prostu poczuć się
+          pewniej w codziennej komunikacji, wspólnie znajdziemy
+          drogę dopasowaną do Twoich potrzeb.
+        </p>
+
+        <div class="adult-programmes">
+          <article class="adult-card">
+            <h3>STARTER</h3>
+            <p>
+              Zacznij swoją przygodę z językiem angielskim,
+              nawet jeśli dopiero stawiasz pierwsze kroki.
+              Buduj podstawy, poznawaj język i stopniowo
+              zyskuj pewność w komunikacji.
+            </p>
+          </article>
+
+          <article class="adult-card">
+            <h3>REGULAR</h3>
+            <p>
+              Rozwijaj angielski systematycznie. Poszerzaj
+              słownictwo, doskonal płynność i wykorzystuj język
+              w sytuacjach, które są dla Ciebie ważne.
+            </p>
+          </article>
+
+          <article class="adult-card">
+            <h3>TOGETHER</h3>
+            <p>
+              Ucz się w parze. Wspólna nauka z drugą osobą,
+              przy indywidualnym podejściu do potrzeb i celów
+              uczestników.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENTOR -->
+    <section class="section" id="mentor">
+      <div class="container mentor-layout">
+        <div class="mentor-copy">
+          <p class="eyebrow">MEET YOUR MENTOR</p>
+          <h2>Za FLOATY stoi doświadczenie, wiedza i wiara w Twój potencjał.</h2>
+
+          <p>
+            Od 10 lat pomagam uczniom rozwijać umiejętności językowe,
+            przełamywać bariery i odnajdywać pewność siebie
+            w komunikacji po angielsku.
+          </p>
+
+          <p>
+            Ukończyłam lingwistykę stosowaną oraz studia podyplomowe
+            z zakresu Business English. Swoją wiedzę i warsztat
+            rozwijałam również poprzez ukończenie szkoleń
+            i warsztatów metody Helen Doron.
+          </p>
+
+          <p>
+            W swojej pracy łączę wiedzę o nauczaniu języka obcego
+            z doświadczeniem i indywidualnym podejściem.
+            Wierzę, że każdy ma własne tempo, potrzeby i potencjał.
+            Zapraszam Cię w tę fascynującą podróż!
+          </p>
+
+          <p class="mentor-quote">
+            „Moją rolą jest otworzyć Ci drzwi do świata języka
+            angielskiego i pomóc Ci zrobić pierwszy krok.”
+          </p>
+        </div>
+
+        <div class="photo-placeholder">
+          <span>YOUR PHOTO HERE</span>
+          <span>MEET YOUR MENTOR</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="section how">
+      <div class="container">
+        <p class="eyebrow">JAK ZACZĄĆ?</p>
+        <h2>Twój rozwój zaczyna się tutaj.</h2>
+        <p class="section-intro">Cztery proste kroki do większej swobody w języku angielskim.</p>
+
+        <div class="steps">
+          <article class="step">
+            <span class="step-number">01.</span>
+            <h3>GET IN TOUCH</h3>
+            <p>
+              Wypełniasz formularz i mówisz, czego potrzebujesz.
+            </p>
+          </article>
+
+          <article class="step">
+            <span class="step-number">02.</span>
+            <h3>LET'S TALK</h3>
+            <p>
+              Spotykamy się online na bezpłatnej rozmowie (15–20 min).
+            </p>
+          </article>
+
+          <article class="step">
+            <span class="step-number">03.</span>
+            <h3>YOUR PLAN</h3>
+            <p>
+              Wspólnie dobieramy program i plan nauki.
+            </p>
+          </article>
+
+          <article class="step">
+            <span class="step-number">04.</span>
+            <h3>START</h3>
+            <p>
+              Rozpoczynamy regularne zajęcia.
+            </p>
+          </article>
+        </div>
+
+        <div class="how-closing">
+          <h3>Bez zobowiązań na starcie.</h3>
+          <p>
+            Najpierw poznajemy Twoje potrzeby, potem wspólnie
+            wybieramy najlepszą drogę.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="container contact-layout">
+        <div class="contact-copy">
+          <p class="eyebrow">LET'S CONNECT</p>
+          <h2>Zrób pierwszy krok.<br>Znajdź swój głos.</h2>
+
+          <p>
+            Chcesz rozpocząć naukę, masz pytania lub nie wiesz,
+            który program będzie dla Ciebie odpowiedni?
+            Napisz lub zadzwoń! Umówimy się na bezpłatną,
+            15–20-minutową rozmowę online, podczas której poznamy
+            Twoje potrzeby i wspólnie zastanowimy się,
+            jak FLOATY może Ci pomóc.
+          </p>
+
+          <div class="contact-details">
+            <p><strong>E-MAIL</strong><br>
+              <a href="mailto:hello@floatystudio.pl">hello@floatystudio.pl</a>
+            </p>
+            <p><strong>PHONE</strong><br>
+              <a href="tel:+48725461336">725 461 336</a>
+            </p>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form">
+          <h3>LET'S CONNECT</h3>
+          <p>
+            Wypełnij formularz, a skontaktujemy się z Tobą,
+            aby umówić bezpłatną rozmowę wstępną.
+          </p>
+
+          <div class="field">
+            <label for="name">Imię i nazwisko</label>
+            <input id="name" name="name" type="text" required>
+          </div>
+
+          <div class="field">
+            <label for="email">Adres e-mail</label>
+            <input id="email" name="email" type="email" required>
+          </div>
+
+          <div class="field">
+            <label for="phone">Numer telefonu</label>
+            <input id="phone" name="phone" type="tel">
+          </div>
+
+          <div class="field">
+            <label for="age">W jakim jesteś przedziale wiekowym?</label>
+            <select id="age" name="age" required>
+              <option value="">Wybierz przedział wiekowy</option>
+              <option>10–14 lat</option>
+              <option>15–19 lat</option>
+              <option>20–26 lat</option>
+              <option>27–100 lat</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="goal">Jaki jest Twój cel?</label>
+            <textarea id="goal" name="goal" required></textarea>
+          </div>
+
+          <div class="field">
+            <label for="format">Preferowana forma zajęć</label>
+            <select id="format" name="format">
+              <option value="">Wybierz</option>
+              <option>INDIVIDUAL</option>
+              <option>TOGETHER – mam partnera do nauki</option>
+              <option>TOGETHER – szukam partnera</option>
+              <option>Jeszcze nie wiem</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="message">Dodatkowe informacje (opcjonalnie)</label>
+            <textarea id="message" name="message"></textarea>
+          </div>
+
+          <label class="consent">
+            <input type="checkbox" required>
+            <span>
+              Wyrażam zgodę na przetwarzanie moich danych osobowych
+              w celu udzielenia odpowiedzi na zapytanie.
+              Szczegóły znajdują się w Polityce prywatności.
+            </span>
+          </label>
+
+          <button class="button" type="submit">WYŚLIJ WIADOMOŚĆ</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <a href="#home" class="logo">FLOATY<span>STUDIO</span></a>
+    <p>© 2026 FLOATY Studio. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById("contact-form").addEventListener("submit", function(event) {
+      event.preventDefault();
+      alert("Formularz jest jeszcze w trakcie konfiguracji. Wkrótce będzie można wysyłać wiadomości bezpośrednio ze strony.");
+    });
+  </script>
+<style>
+/* ===== FLOATY STUDIO — aktualizacja projektu ===== */
+
+:root {
+  --floaty-navy: #172B49;
+  --floaty-beige: #E9DFD0;
+  --floaty-white: #F7F5F0;
+  --floaty-text: #26364A;
+}
+
+/* Logo i hasło */
+
+.brand-lockup {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+  flex-shrink: 0;
+}
+
+.brand-lockup .logo {
+  display: flex;
+  align-items: center;
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.brand-lockup .logo img {
+  display: block;
+  width: 185px;
+  height: auto;
+  max-height: 65px;
+  object-fit: contain;
+  object-position: left center;
+}
+
+.brand-tagline {
+  color: var(--floaty-navy);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+
+/* Pierwszy ekran */
+
+.hero h1 {
+  white-space: nowrap;
+  font-size: clamp(42px, 6.5vw, 100px);
+  line-height: 0.98;
+  letter-spacing: -0.035em;
+}
+
+.hero-description,
+.section-intro {
+  color: var(--floaty-text);
+  font-weight: 500;
+  line-height: 1.8;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 30px;
+}
+
+/* Mocniejsze przyciski */
+
+.hero .button,
+.offer-link .button,
+.contact .button,
+.how .button {
+  background: var(--floaty-navy);
+  color: #FFFFFF;
+  border: 2px solid var(--floaty-navy);
+  padding: 16px 25px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  transition: background 0.25s ease,
+              color 0.25s ease,
+              transform 0.25s ease;
+}
+
+.hero .button:hover,
+.offer-link .button:hover,
+.contact .button:hover,
+.how .button:hover {
+  background: #29476D;
+  color: #FFFFFF;
+  border-color: #29476D;
+  transform: translateY(-3px);
+}
+
+.hero .button.secondary {
+  background: transparent;
+  color: var(--floaty-navy);
+}
+
+.hero .button.secondary:hover {
+  background: var(--floaty-navy);
+  color: #FFFFFF;
+}
+
+/* Oferta dla dorosłych */
+
+.adults {
+  background: var(--floaty-navy);
+  color: var(--floaty-white);
+}
+
+.adults h2,
+.adults .eyebrow,
+.adults .section-intro {
+  color: var(--floaty-white);
+}
+
+.adults .adult-card {
+  background: #F1E9DD;
+  color: var(--floaty-navy);
+  border: none;
+  padding: 32px;
+  transition: transform 0.3s ease;
+}
+
+.adults .adult-card:hover {
+  transform: translateY(-6px);
+}
+
+.adults .adult-card p {
+  color: #35465C;
+  line-height: 1.7;
+}
+
+.adults .offer-link {
+  margin-top: 32px;
+}
+
+.adults .offer-link .button {
+  background: var(--floaty-white);
+  color: var(--floaty-navy);
+  border-color: var(--floaty-white);
+}
+
+.adults .offer-link .button:hover {
+  background: var(--floaty-beige);
+  border-color: var(--floaty-beige);
+}
+
+/* Animacje przy przewijaniu */
+
+.floaty-reveal {
+  opacity: 0;
+  transition:
+    opacity 1.2s ease,
+    transform 1.2s cubic-bezier(.2,.7,.2,1);
+}
+
+.floaty-reveal.from-left {
+  transform: translateX(-90px);
+}
+
+.floaty-reveal.from-right {
+  transform: translateX(90px);
+}
+
+.floaty-reveal.is-visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Przycisk boczny */
+
+.floaty-sticky {
+  position: fixed;
+  z-index: 999;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  display: block;
+  padding: 20px 11px;
+  background: var(--floaty-navy);
+  color: #FFFFFF;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  writing-mode: vertical-rl;
+  border-radius: 12px 0 0 12px;
+  box-shadow: 0 8px 24px rgba(23,43,73,0.2);
+  transition: background 0.25s ease,
+              padding-right 0.25s ease;
+}
+
+.floaty-sticky:hover {
+  background: #29476D;
+  padding-right: 17px;
+}
+
+/* Urządzenia mobilne */
+
+@media (max-width: 768px) {
+  .brand-lockup .logo img {
+    width: 140px;
+  }
+
+  .brand-lockup .logo {
+    font-size: 23px;
+  }
+
+  .brand-tagline {
+    font-size: 10px;
+  }
+
+  .hero h1 {
+    font-size: clamp(34px, 8vw, 60px);
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-actions .button {
+    text-align: center;
+  }
+
+  .floaty-sticky {
+    top: auto;
+    bottom: 20px;
+    transform: none;
+    writing-mode: horizontal-tb;
+    padding: 12px 15px;
+    font-size: 10px;
+  }
+}
+
+/* Poszanowanie ustawień użytkownika */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .floaty-reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+</style>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  /* Logo i hasło marki */
+
+  const headerLogo = document.querySelector("header .logo");
+  const tagline = document.querySelector(".hero-tagline");
+
+  if (headerLogo) {
+    const brand = document.createElement("div");
+    brand.className = "brand-lockup";
+
+    headerLogo.parentNode.insertBefore(brand, headerLogo);
+    brand.appendChild(headerLogo);
+
+    const image = document.createElement("img");
+    image.src = "logo.webp";
+    image.alt = "FLOATY Studio";
+
+    image.onerror = function () {
+      image.remove();
+    };
+
+    headerLogo.prepend(image);
+
+    if (tagline) {
+      tagline.className = "brand-tagline";
+      brand.appendChild(tagline);
+    }
+  }
+
+  /* Pierwszy ekran */
+
+  const hero = document.querySelector(".hero");
+
+  if (hero) {
+    const heading = hero.querySelector("h1");
+    const subtitle = hero.querySelector(".hero-subtitle");
+    const mainButton = hero.querySelector(".button");
+
+    if (heading) {
+      heading.textContent = "FIND YOUR VOICE";
+    }
+
+    if (subtitle) {
+      subtitle.remove();
+    }
+
+    if (mainButton) {
+      const actions = document.createElement("div");
+      actions.className = "hero-actions";
+
+      mainButton.parentNode.insertBefore(actions, mainButton);
+
+      mainButton.textContent = "ZNAJDŹ SWÓJ KURS";
+      mainButton.href = "#offer";
+      actions.appendChild(mainButton);
+
+      const secondButton = document.createElement("a");
+      secondButton.className = "button secondary";
+      secondButton.href = "#contact";
+      secondButton.textContent = "UMÓW BEZPŁATNĄ ROZMOWĘ";
+
+      actions.appendChild(secondButton);
+    }
+  }
+
+  /* Sekcja WHY FLOATY */
+
+  const why = document.querySelector(".why");
+
+  if (why) {
+    const eyebrow = why.querySelector(".eyebrow");
+
+    if (eyebrow) {
+      eyebrow.remove();
+    }
+  }
+
+  /* Oferta dla młodzieży */
+
+  const teens = document.querySelector("#offer");
+
+  if (teens) {
+    const button = teens.querySelector(".offer-link .button");
+
+    if (button) {
+      button.textContent = "WYBIERZ SWOJE ZAJĘCIA";
+      button.href = "#contact";
+    }
+  }
+
+  /* Oferta dla dorosłych */
+
+  const adults = document.querySelector(".adults");
+
+  if (adults) {
+    adults.id = "adults";
+
+    const intro = adults.querySelector(".section-intro");
+
+    if (intro) {
+      intro.textContent =
+        "Jeśli tylko chcesz swobodniej rozmawiać, rozwijać angielski potrzebny do pracy lub codziennej komunikacji, albo wreszcie chcesz zrobić coś dla siebie, w FLOATY wspólnie znajdziemy drogę dopasowaną do Twoich potrzeb.";
+    }
+
+    const container = adults.querySelector(".container");
+
+    if (container) {
+      const offerLink = document.createElement("div");
+      offerLink.className = "offer-link";
+
+      const button = document.createElement("a");
+      button.className = "button";
+      button.href = "#contact";
+      button.textContent = "WYBIERZ SWOJE ZAJĘCIA";
+
+      offerLink.appendChild(button);
+      container.appendChild(offerLink);
+    }
+  }
+
+  /* Sekcja O MNIE */
+
+  const mentor = document.querySelector("#mentor");
+
+  if (mentor) {
+    const eyebrow = mentor.querySelector(".mentor-copy .eyebrow");
+    const quote = mentor.querySelector(".mentor-quote");
+
+    if (eyebrow) {
+      eyebrow.remove();
+    }
+
+    if (quote) {
+      quote.textContent = quote.textContent
+        .replace(/[„”]/g, "")
+        .trim();
+    }
+  }
+
+  /* Proces współpracy */
+
+  const how = document.querySelector(".how");
+
+  if (how) {
+    const eyebrow = how.querySelector(".eyebrow");
+
+    if (eyebrow) {
+      eyebrow.remove();
+    }
+  }
+
+  /* Kontakt */
+
+  const contact = document.querySelector("#contact");
+
+  if (contact) {
+    const copy = contact.querySelector(".contact-copy");
+    const details = contact.querySelector(".contact-details");
+    const submit = contact.querySelector(
+      'button[type="submit"]'
+    );
+
+    if (copy && details) {
+      const actions = document.createElement("div");
+      actions.className = "offer-link";
+
+      const button = document.createElement("a");
+      button.className = "button";
+      button.href = "#contact-form";
+      button.textContent = "UMÓW BEZPŁATNĄ ROZMOWĘ";
+
+      actions.appendChild(button);
+      copy.insertBefore(actions, details);
+    }
+
+    if (submit) {
+      submit.textContent = "POROZMAWIAJMY";
+    }
+  }
+
+  /* Nowa kolejność sekcji */
+
+  const main = document.querySelector("main");
+
+  if (main) {
+    [teens, adults, contact, mentor, how, why]
+      .forEach(function (section) {
+        if (section) {
+          main.appendChild(section);
+        }
+      });
+  }
+
+  /* Przycisk boczny */
+
+  const sticky = document.createElement("a");
+  sticky.className = "floaty-sticky";
+  sticky.href = "#contact-form";
+  sticky.textContent = "UMÓW SIĘ TERAZ";
+
+  document.body.appendChild(sticky);
+
+/* Kolejność sekcji i animacje */
+
+[teens, adults, how, why, mentor, contact]
+  .forEach(function(section) {
+    if (section) {
+      main.appendChild(section);
+    }
+  });
+
+if ("IntersectionObserver" in window) {
+  const observer = new IntersectionObserver(
+    function(entries) {
+      entries.forEach(function(entry) {
+        entry.target.classList.toggle(
+          "is-visible",
+          entry.isIntersecting
+        );
+      });
+    },
+    {
+      threshold: 0,
+      rootMargin: "-60px 0px -80px 0px"
+    }
+  );
+
+  [teens, adults, how, why, mentor, contact]
+    .forEach(function(section, index) {
+      if (section) {
+        section.classList.remove(
+          "is-visible",
+          "from-left",
+          "from-right"
+        );
+
+        section.classList.add(
+          "floaty-reveal",
+          index % 2 === 0
+            ? "from-left"
+            : "from-right"
+        );
+
+        observer.observe(section);
+      }
+    });
+}
+
+});
+</script>
+<style>
+/* ===== NOWY NAGŁÓWEK FLOATY STUDIO ===== */
+
+header {
+  background: #172B49;
+  color: #F7F5F0;
+  border-bottom: 1px solid #D7B990;
+}
+
+header .navigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 100px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+
+header .brand-lockup {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+  flex-shrink: 0;
+}
+
+/* Usunięcie powtórzonej nazwy */
+
+header .brand-lockup .logo {
+  display: block;
+  font-size: 0;
+  line-height: 0;
+}
+
+header .brand-lockup .logo span {
+  display: none;
+}
+
+/* Logo graficzne */
+
+header .brand-lockup .logo img {
+  display: block;
+  width: 170px;
+  height: 65px;
+  max-height: none;
+  object-fit: contain;
+  object-position: center;
+  background: #F7F5F0;
+  border-radius: 2px;
+}
+
+/* Hasło pod logo */
+
+header .brand-tagline {
+  color: #F7F5F0;
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+/* Większe napisy menu */
+
+header nav {
+  display: flex;
+  align-items: center;
+  gap: clamp(25px, 3.5vw, 55px);
+}
+
+header nav a {
+  color: #F7F5F0;
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+header nav a:hover {
+  color: #D7B990;
+}
+
+/* Wygląd na telefonie */
+
+@media (max-width: 768px) {
+  header .navigation {
+    flex-direction: column;
+    gap: 18px;
+    min-height: auto;
+    padding-top: 15px;
+    padding-bottom: 18px;
+  }
+
+  header .brand-lockup {
+    align-items: center;
+  }
+
+  header .brand-lockup .logo img {
+    width: 135px;
+    height: 50px;
+  }
+
+  header .brand-tagline {
+    font-size: 11px;
+  }
+
+  header nav {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  header nav a {
+    font-size: 13px;
+    letter-spacing: 0.03em;
+  }
+}
+</style>
+  <style>
+/* ===== KOLORYSTYKA FLOATY STUDIO ===== */
+
+/* Sekcja dla młodzieży */
+
+#offer {
+  background: #F7F5F0;
+}
+
+/* Sekcja dla dorosłych */
+
+.adults {
+  background: #172B49;
+  color: #F7F5F0;
+}
+
+.adults h2,
+.adults .eyebrow,
+.adults .section-intro {
+  color: #F7F5F0;
+}
+
+.adults .adult-card {
+  background: #E9DFD0;
+  color: #172B49;
+  border: none;
+  padding: 32px;
+}
+
+.adults .adult-card p {
+  color: #35465C;
+}
+
+.adults .offer-link .button {
+  background: #F7F5F0;
+  color: #172B49;
+  border-color: #F7F5F0;
+}
+
+/* Cztery kroki */
+
+.how {
+  background: #E9DFD0;
+}
+
+/* Dlaczego FLOATY */
+
+.why {
+  background: #172B49;
+  color: #F7F5F0;
+}
+
+.why h2,
+.why h3,
+.why .section-intro {
+  color: #F7F5F0;
+}
+
+.why .pillar-number {
+  color: #D7B990;
+}
+
+.why .pillar p {
+  color: #E9DFD0;
+}
+
+/* O mnie */
+
+#mentor {
+  background: #E9DFD0;
+}
+
+/* Kontakt */
+
+.contact {
+  background: #F7F5F0;
+}
+
+/* Większe nagłówki */
+
+.section h2 {
+  font-size: clamp(42px, 5vw, 76px);
+  line-height: 1.06;
+}
+
+.section-intro,
+.hero-description {
+  font-size: clamp(17px, 1.5vw, 21px);
+}
+
+/* Pulsujący przycisk */
+
+.floaty-pulse {
+  animation: floatyPulse 2.8s ease-in-out infinite;
+}
+
+@keyframes floatyPulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(215,185,144,0);
+  }
+
+  50% {
+    box-shadow: 0 0 0 8px rgba(215,185,144,0.5);
+  }
+}
+
+/* Pasek boczny */
+
+.floaty-sticky {
+  background: #172B49;
+  border: 1px solid #D7B990;
+  border-right: 0;
+  font-size: 13px;
+  padding: 22px 12px;
+  transition:
+    transform 0.65s ease,
+    background 0.3s ease;
+}
+
+.floaty-sticky.floaty-peek {
+  transform: translate(-12px, -50%);
+}
+
+.floaty-sticky:hover {
+  background: #29476D;
+  transform: translate(-18px, -50%);
+}
+
+@media (max-width: 768px) {
+  .floaty-sticky.floaty-peek {
+    transform: translateY(-8px);
+  }
+
+  .floaty-sticky:hover {
+    transform: translateY(-8px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .floaty-pulse {
+    animation: none;
+  }
+
+  .floaty-sticky {
+    transform: none !important;
+  }
+}
+</style>
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+
+  /* Pulsacja przycisków */
+
+  document.querySelectorAll(".button").forEach(function(button) {
+    if (
+      button.textContent.trim() ===
+      "UMÓW BEZPŁATNĄ ROZMOWĘ"
+    ) {
+      button.classList.add("floaty-pulse");
+    }
+  });
+
+  /* Wysuwanie paska bocznego */
+
+  const sticky = document.querySelector(".floaty-sticky");
+
+  if (sticky) {
+    sticky.textContent = "UMÓW SIĘ NA ROZMOWĘ";
+
+    let lastY = window.scrollY;
+    let timer;
+
+    window.addEventListener("scroll", function() {
+      const currentY = window.scrollY;
+
+      if (currentY > lastY && currentY > 250) {
+        sticky.classList.add("floaty-peek");
+
+        clearTimeout(timer);
+
+        timer = setTimeout(function() {
+          sticky.classList.remove("floaty-peek");
+        }, 1300);
+      }
+
+      lastY = currentY;
+    }, { passive: true });
+  }
+
+});
+</script>
+<style>
+.floaty-hero{position:relative;min-height:calc(100vh - 100px);display:flex;align-items:center;justify-content:center;overflow:hidden;padding:100px 24px 150px;background:linear-gradient(145deg,#172B49 0%,#233E60 55%,#172B49 100%);text-align:center;isolation:isolate}
+.floaty-hero-glow{position:absolute;width:650px;height:650px;border-radius:50%;background:rgba(233,223,208,.13);filter:blur(120px);pointer-events:none;z-index:-1}
+.floaty-hero-content{position:relative;z-index:2;max-width:1200px}
+.floaty-hero-label{color:#E9DFD0;font-family:Manrope,sans-serif;font-size:13px;letter-spacing:3px;animation:floatyHeroEnter .9s ease both}
+.floaty-hero h1{margin:20px 0 10px;color:#F7F5F0;font-family:"DM Serif Display",serif;font-size:clamp(44px,8vw,120px);font-weight:400;line-height:1;white-space:nowrap;animation:floatyHeroEnter 1s ease .15s both}
+.floaty-hero-tagline{margin:22px 0;color:#E9DFD0;font-family:"DM Serif Display",serif;font-size:clamp(25px,4vw,42px);animation:floatyHeroEnter 1s ease .3s both}
+.floaty-hero-description{max-width:670px;margin:0 auto;color:#fff;font-family:Manrope,sans-serif;font-size:19px;line-height:1.8;animation:floatyHeroEnter 1s ease .45s both}
+.floaty-hero-actions{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:16px;margin-top:40px;animation:floatyHeroEnter 1s ease .6s both}
+.floaty-hero-actions a{display:inline-flex;align-items:center;justify-content:center;gap:14px;padding:18px 26px;border-radius:100px;font-family:Manrope,sans-serif;font-size:13px;font-weight:700;text-decoration:none;transition:transform .3s ease,box-shadow .3s ease,background .3s ease}
+.floaty-hero-actions a:hover{transform:translateY(-4px)}
+.floaty-hero-primary{background:#E9DFD0;color:#172B49;box-shadow:0 0 30px rgba(233,223,208,.3)}
+.floaty-hero-primary:hover{box-shadow:0 0 45px rgba(233,223,208,.55)}
+.floaty-hero-secondary{border:1px solid rgba(255,255,255,.65);color:#fff;background:transparent}
+.floaty-hero-secondary:hover{background:rgba(255,255,255,.12)}
+.floaty-hero-wave{position:absolute;bottom:-2px;left:0;width:100%;height:90px;line-height:0;pointer-events:none}
+.floaty-hero-wave svg{display:block;width:100%;height:100%}
+.floaty-hero-wave path{fill:#F7F5F0}
+@keyframes floatyHeroEnter{from{opacity:0;transform:translateY(35px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:768px){.floaty-hero{min-height:calc(90vh - 80px);padding:85px 18px 130px}.floaty-hero h1{font-size:clamp(29px,7.5vw,58px)}.floaty-hero-label{font-size:10px;letter-spacing:2px}.floaty-hero-description{font-size:16px}.floaty-hero-actions{flex-direction:column}.floaty-hero-actions a{width:100%;max-width:310px}}
+@media(prefers-reduced-motion:reduce){.floaty-hero *{animation:none!important;transition:none!important}}
+</style>
+<style>
+/* FLOATY – spójne tło i czytelna hierarchia */
+main{background:linear-gradient(145deg,#172B49 0%,#233E60 55%,#172B49 100%);color:#F7F5F0}
+main .section{background:transparent!important;color:#F7F5F0}
+main .section h2,main .section-intro,main .mentor-copy p,main .contact-copy p{color:#F7F5F0}
+main .eyebrow{color:#E9DFD0}
+#offer,.adults,.why,.how,#mentor,.contact{padding-top:85px;padding-bottom:85px}
+#offer,.adults{background:linear-gradient(90deg,rgba(233,223,208,.035),rgba(233,223,208,.085),rgba(233,223,208,.035))!important}
+#offer .eyebrow,.adults .eyebrow{font-size:clamp(28px,4vw,48px);font-weight:700;letter-spacing:.035em;margin-bottom:16px}
+#offer h2,.adults h2{font-size:clamp(30px,4vw,52px);color:#E9DFD0}
+#offer .programmes,.adults .adult-programmes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:40px}
+#offer .programme,.adults .adult-card{position:relative;display:flex;flex-direction:column;min-height:290px;padding:34px;background:#E9DFD0;color:#172B49;border:0;border-radius:4px;box-shadow:0 12px 30px rgba(0,0,0,.12)}
+#offer .programme:nth-child(even),.adults .adult-card:nth-child(even){background:#F7F5F0}
+#offer .programme h3,.adults .adult-card h3{color:#172B49;font-size:clamp(22px,2.4vw,32px);line-height:1.15;margin:10px 0}
+#offer .programme p,.adults .adult-card p{color:#263B55;font-size:17px;line-height:1.65}
+#offer .programme-number,.adults .adult-card::before{color:#52637A;font-size:34px;font-family:var(--serif)}
+#offer .programme-type,#offer .duration{color:#35465C;font-size:13px;font-weight:700}
+#offer .duration{margin-top:auto}
+.why .pillars{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.why .pillar,.why .pillar:nth-child(n){background:#E9DFD0;color:#172B49;padding:28px;border-radius:4px}
+.why .pillar:nth-child(even){background:#F7F5F0}
+.why .pillar h3{color:#172B49;font-size:22px;line-height:1.2}
+.why .pillar p{color:#263B55;font-size:16px;line-height:1.6}
+.why .pillar-number{color:#52637A}
+.how .steps{margin:28px 0;gap:18px}
+.how .step{padding:18px;border:1px solid rgba(233,223,208,.35);border-radius:4px}
+.how .step-number{color:#E9DFD0;font-size:26px}
+.how .step h3{color:#F7F5F0;margin:8px 0;font-size:16px}
+.how .step p{color:#F7F5F0;font-size:14px;line-height:1.45}
+.how .how-closing{padding:18px;background:rgba(233,223,208,.12);color:#F7F5F0}
+.how .how-closing h3,.how .how-closing p{color:#F7F5F0;margin:0}
+#mentor .photo-placeholder{background:rgba(233,223,208,.12);color:#F7F5F0}
+#mentor .mentor-quote{color:#E9DFD0}
+.contact .contact-form{background:#E9DFD0;color:#172B49}
+.contact .contact-form h3,.contact .contact-form p,.contact .contact-form label{color:#172B49}
+main .offer-link .button{background:#E9DFD0;color:#172B49;border-color:#E9DFD0}
+main .offer-link .button:hover{background:#F7F5F0;color:#172B49}
+.floaty-item{transition:opacity .85s ease,transform .85s cubic-bezier(.2,.7,.2,1),box-shadow .3s ease;transition-delay:var(--floaty-delay,0ms)}
+.floaty-item.floaty-wait{opacity:0;transform:translateY(45px)}
+.floaty-item.floaty-show{opacity:1;transform:translateY(0)}
+#offer .programme.floaty-show:hover,.adults .adult-card.floaty-show:hover,.why .pillar.floaty-show:hover{transform:translateY(-7px);box-shadow:0 18px 38px rgba(0,0,0,.22)}
+@media(max-width:768px){#offer,.adults,.why,.how,#mentor,.contact{padding-top:55px;padding-bottom:55px}#offer .programmes,.adults .adult-programmes,.why .pillars,.how .steps{grid-template-columns:1fr}#offer .programme,.adults .adult-card{min-height:0;padding:24px}#offer .programme p,.adults .adult-card p{font-size:16px}}
+@media(prefers-reduced-motion:reduce){.floaty-item,.floaty-item.floaty-wait,.floaty-item.floaty-show{opacity:1!important;transform:none!important;transition:none!important}}
+</style>
+<script>
+document.addEventListener("DOMContentLoaded",function(){
+  const adultCards=document.querySelectorAll(".adults .adult-card");
+  adultCards.forEach(function(card,i){const n=document.createElement("span");n.className="adult-programme-number";n.style.cssText="font-size:34px;color:#52637A;font-family:var(--serif)";n.textContent=String(i+1).padStart(2,"0")+".";card.prepend(n);});
+  const shortSteps=["Wypełniasz formularz i mówisz, czego potrzebujesz.","Spotykamy się online na bezpłatnej rozmowie (15–20 min).","Wspólnie dobieramy program i plan nauki.","Rozpoczynamy regularne zajęcia."];
+  document.querySelectorAll(".how .step p").forEach(function(p,i){if(shortSteps[i])p.textContent=shortSteps[i];});
+  const targets=document.querySelectorAll("#offer .eyebrow,#offer h2,#offer .section-intro,.adults .eyebrow,.adults h2,.adults .section-intro,.why .why-heading,.why .section-intro,.how h2,.mentor-copy,.contact-copy,#offer .programme,.adults .adult-card,.why .pillar,.how .step");
+  if(!("IntersectionObserver" in window))return;
+  const observer=new IntersectionObserver(function(entries){entries.forEach(function(entry){entry.target.classList.toggle("floaty-wait",!entry.isIntersecting);entry.target.classList.toggle("floaty-show",entry.isIntersecting);});},{threshold:.08,rootMargin:"0px 0px -35px 0px"});
+  targets.forEach(function(el,i){el.classList.add("floaty-item");el.style.setProperty("--floaty-delay",(el.matches(".programme,.adult-card,.pillar,.step")?Array.from(el.parentElement.children).indexOf(el)%2*90:0)+"ms");observer.observe(el);});
+});
+</script>
+
+<style>
+/* Widoczniejsze logo i kontrastowy boczny przycisk */
+header .brand-lockup {gap:0; justify-content:center;}
+header .brand-lockup .logo img {
+ width:auto; height:88px; max-height:88px; max-width:260px;
+ object-fit:contain; object-position:left center;
+}
+header .brand-tagline {margin-top:0;}
+@media(max-width:768px){
+ header .brand-lockup .logo img {height:58px;max-height:58px;max-width:180px;}
+}
+.floaty-sticky,.floaty-sticky:hover {
+ background:#E9DFD0; color:#172B49; border-color:#E9DFD0;
+ box-shadow:0 3px 18px rgba(0,0,0,.2); font-weight:800;
+}
+.floaty-sticky:hover {background:#fff4e3;}
+</style>
+
+</body>
+</html>
+```
