@@ -850,16 +850,16 @@
     <!-- HOW IT WORKS -->
     <section class="section how">
       <div class="container">
-        <p class="eyebrow">HOW IT WORKS</p>
-        <h2>Four steps to find your voice.</h2>
+        <p class="eyebrow">JAK ZACZĄĆ?</p>
+        <h2>Twój rozwój zaczyna się tutaj.</h2>
+        <p class="section-intro">Cztery proste kroki do większej swobody w języku angielskim.</p>
 
         <div class="steps">
           <article class="step">
             <span class="step-number">01.</span>
             <h3>GET IN TOUCH</h3>
             <p>
-              Wypełniasz formularz kontaktowy i opowiadasz nam,
-              czego potrzebujesz.
+              Wypełniasz formularz i mówisz, czego potrzebujesz.
             </p>
           </article>
 
@@ -867,8 +867,7 @@
             <span class="step-number">02.</span>
             <h3>LET'S TALK</h3>
             <p>
-              Umawiamy się na bezpłatną, 15–20-minutową rozmowę online.
-              Poznajemy się, rozmawiamy o Twoich celach i potrzebach.
+              Spotykamy się online na bezpłatnej rozmowie (15–20 min).
             </p>
           </article>
 
@@ -876,8 +875,7 @@
             <span class="step-number">03.</span>
             <h3>YOUR PLAN</h3>
             <p>
-              Dobieramy odpowiedni program, formę współpracy
-              i indywidualny plan nauki.
+              Wspólnie dobieramy program i plan nauki.
             </p>
           </article>
 
@@ -885,8 +883,7 @@
             <span class="step-number">04.</span>
             <h3>START</h3>
             <p>
-              Rozpoczynamy regularne spotkania i wspólną pracę
-              nad Twoim angielskim.
+              Rozpoczynamy regularne zajęcia.
             </p>
           </article>
         </div>
@@ -1848,6 +1845,81 @@ document.addEventListener("DOMContentLoaded", function() {
 @media(max-width:768px){.floaty-hero{min-height:calc(90vh - 80px);padding:85px 18px 130px}.floaty-hero h1{font-size:clamp(29px,7.5vw,58px)}.floaty-hero-label{font-size:10px;letter-spacing:2px}.floaty-hero-description{font-size:16px}.floaty-hero-actions{flex-direction:column}.floaty-hero-actions a{width:100%;max-width:310px}}
 @media(prefers-reduced-motion:reduce){.floaty-hero *{animation:none!important;transition:none!important}}
 </style>
+<style>
+/* FLOATY – spójne tło i czytelna hierarchia */
+main{background:linear-gradient(145deg,#172B49 0%,#233E60 55%,#172B49 100%);color:#F7F5F0}
+main .section{background:transparent!important;color:#F7F5F0}
+main .section h2,main .section-intro,main .mentor-copy p,main .contact-copy p{color:#F7F5F0}
+main .eyebrow{color:#E9DFD0}
+#offer,.adults,.why,.how,#mentor,.contact{padding-top:85px;padding-bottom:85px}
+#offer,.adults{background:linear-gradient(90deg,rgba(233,223,208,.035),rgba(233,223,208,.085),rgba(233,223,208,.035))!important}
+#offer .eyebrow,.adults .eyebrow{font-size:clamp(28px,4vw,48px);font-weight:700;letter-spacing:.035em;margin-bottom:16px}
+#offer h2,.adults h2{font-size:clamp(30px,4vw,52px);color:#E9DFD0}
+#offer .programmes,.adults .adult-programmes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:40px}
+#offer .programme,.adults .adult-card{position:relative;display:flex;flex-direction:column;min-height:290px;padding:34px;background:#E9DFD0;color:#172B49;border:0;border-radius:4px;box-shadow:0 12px 30px rgba(0,0,0,.12)}
+#offer .programme:nth-child(even),.adults .adult-card:nth-child(even){background:#F7F5F0}
+#offer .programme h3,.adults .adult-card h3{color:#172B49;font-size:clamp(22px,2.4vw,32px);line-height:1.15;margin:10px 0}
+#offer .programme p,.adults .adult-card p{color:#263B55;font-size:17px;line-height:1.65}
+#offer .programme-number,.adults .adult-card::before{color:#52637A;font-size:34px;font-family:var(--serif)}
+#offer .programme-type,#offer .duration{color:#35465C;font-size:13px;font-weight:700}
+#offer .duration{margin-top:auto}
+.why .pillars{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.why .pillar,.why .pillar:nth-child(n){background:#E9DFD0;color:#172B49;padding:28px;border-radius:4px}
+.why .pillar:nth-child(even){background:#F7F5F0}
+.why .pillar h3{color:#172B49;font-size:22px;line-height:1.2}
+.why .pillar p{color:#263B55;font-size:16px;line-height:1.6}
+.why .pillar-number{color:#52637A}
+.how .steps{margin:28px 0;gap:18px}
+.how .step{padding:18px;border:1px solid rgba(233,223,208,.35);border-radius:4px}
+.how .step-number{color:#E9DFD0;font-size:26px}
+.how .step h3{color:#F7F5F0;margin:8px 0;font-size:16px}
+.how .step p{color:#F7F5F0;font-size:14px;line-height:1.45}
+.how .how-closing{padding:18px;background:rgba(233,223,208,.12);color:#F7F5F0}
+.how .how-closing h3,.how .how-closing p{color:#F7F5F0;margin:0}
+#mentor .photo-placeholder{background:rgba(233,223,208,.12);color:#F7F5F0}
+#mentor .mentor-quote{color:#E9DFD0}
+.contact .contact-form{background:#E9DFD0;color:#172B49}
+.contact .contact-form h3,.contact .contact-form p,.contact .contact-form label{color:#172B49}
+main .offer-link .button{background:#E9DFD0;color:#172B49;border-color:#E9DFD0}
+main .offer-link .button:hover{background:#F7F5F0;color:#172B49}
+.floaty-item{transition:opacity .85s ease,transform .85s cubic-bezier(.2,.7,.2,1),box-shadow .3s ease;transition-delay:var(--floaty-delay,0ms)}
+.floaty-item.floaty-wait{opacity:0;transform:translateY(45px)}
+.floaty-item.floaty-show{opacity:1;transform:translateY(0)}
+#offer .programme.floaty-show:hover,.adults .adult-card.floaty-show:hover,.why .pillar.floaty-show:hover{transform:translateY(-7px);box-shadow:0 18px 38px rgba(0,0,0,.22)}
+@media(max-width:768px){#offer,.adults,.why,.how,#mentor,.contact{padding-top:55px;padding-bottom:55px}#offer .programmes,.adults .adult-programmes,.why .pillars,.how .steps{grid-template-columns:1fr}#offer .programme,.adults .adult-card{min-height:0;padding:24px}#offer .programme p,.adults .adult-card p{font-size:16px}}
+@media(prefers-reduced-motion:reduce){.floaty-item,.floaty-item.floaty-wait,.floaty-item.floaty-show{opacity:1!important;transform:none!important;transition:none!important}}
+</style>
+<script>
+document.addEventListener("DOMContentLoaded",function(){
+  const adultCards=document.querySelectorAll(".adults .adult-card");
+  adultCards.forEach(function(card,i){const n=document.createElement("span");n.className="adult-programme-number";n.style.cssText="font-size:34px;color:#52637A;font-family:var(--serif)";n.textContent=String(i+1).padStart(2,"0")+".";card.prepend(n);});
+  const shortSteps=["Wypełniasz formularz i mówisz, czego potrzebujesz.","Spotykamy się online na bezpłatnej rozmowie (15–20 min).","Wspólnie dobieramy program i plan nauki.","Rozpoczynamy regularne zajęcia."];
+  document.querySelectorAll(".how .step p").forEach(function(p,i){if(shortSteps[i])p.textContent=shortSteps[i];});
+  const targets=document.querySelectorAll("#offer .eyebrow,#offer h2,#offer .section-intro,.adults .eyebrow,.adults h2,.adults .section-intro,.why .why-heading,.why .section-intro,.how h2,.mentor-copy,.contact-copy,#offer .programme,.adults .adult-card,.why .pillar,.how .step");
+  if(!("IntersectionObserver" in window))return;
+  const observer=new IntersectionObserver(function(entries){entries.forEach(function(entry){entry.target.classList.toggle("floaty-wait",!entry.isIntersecting);entry.target.classList.toggle("floaty-show",entry.isIntersecting);});},{threshold:.08,rootMargin:"0px 0px -35px 0px"});
+  targets.forEach(function(el,i){el.classList.add("floaty-item");el.style.setProperty("--floaty-delay",(el.matches(".programme,.adult-card,.pillar,.step")?Array.from(el.parentElement.children).indexOf(el)%2*90:0)+"ms");observer.observe(el);});
+});
+</script>
+
+<style>
+/* Widoczniejsze logo i kontrastowy boczny przycisk */
+header .brand-lockup {gap:0; justify-content:center;}
+header .brand-lockup .logo img {
+ width:auto; height:88px; max-height:88px; max-width:260px;
+ object-fit:contain; object-position:left center;
+}
+header .brand-tagline {margin-top:0;}
+@media(max-width:768px){
+ header .brand-lockup .logo img {height:58px;max-height:58px;max-width:180px;}
+}
+.floaty-sticky,.floaty-sticky:hover {
+ background:#E9DFD0; color:#172B49; border-color:#E9DFD0;
+ box-shadow:0 3px 18px rgba(0,0,0,.2); font-weight:800;
+}
+.floaty-sticky:hover {background:#fff4e3;}
+</style>
+
 </body>
 </html>
 ```
