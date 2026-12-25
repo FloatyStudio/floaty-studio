@@ -1006,6 +1006,500 @@
       alert("Formularz jest jeszcze w trakcie konfiguracji. Wkrótce będzie można wysyłać wiadomości bezpośrednio ze strony.");
     });
   </script>
+<style>
+/* ===== FLOATY STUDIO — aktualizacja projektu ===== */
 
+:root {
+  --floaty-navy: #172B49;
+  --floaty-beige: #E9DFD0;
+  --floaty-white: #F7F5F0;
+  --floaty-text: #26364A;
+}
+
+/* Logo i hasło */
+
+.brand-lockup {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+  flex-shrink: 0;
+}
+
+.brand-lockup .logo {
+  display: flex;
+  align-items: center;
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.brand-lockup .logo img {
+  display: block;
+  width: 185px;
+  height: auto;
+  max-height: 65px;
+  object-fit: contain;
+  object-position: left center;
+}
+
+.brand-tagline {
+  color: var(--floaty-navy);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+
+/* Pierwszy ekran */
+
+.hero h1 {
+  white-space: nowrap;
+  font-size: clamp(42px, 6.5vw, 100px);
+  line-height: 0.98;
+  letter-spacing: -0.035em;
+}
+
+.hero-description,
+.section-intro {
+  color: var(--floaty-text);
+  font-weight: 500;
+  line-height: 1.8;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 30px;
+}
+
+/* Mocniejsze przyciski */
+
+.hero .button,
+.offer-link .button,
+.contact .button,
+.how .button {
+  background: var(--floaty-navy);
+  color: #FFFFFF;
+  border: 2px solid var(--floaty-navy);
+  padding: 16px 25px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  transition: background 0.25s ease,
+              color 0.25s ease,
+              transform 0.25s ease;
+}
+
+.hero .button:hover,
+.offer-link .button:hover,
+.contact .button:hover,
+.how .button:hover {
+  background: #29476D;
+  color: #FFFFFF;
+  border-color: #29476D;
+  transform: translateY(-3px);
+}
+
+.hero .button.secondary {
+  background: transparent;
+  color: var(--floaty-navy);
+}
+
+.hero .button.secondary:hover {
+  background: var(--floaty-navy);
+  color: #FFFFFF;
+}
+
+/* Oferta dla dorosłych */
+
+.adults {
+  background: var(--floaty-navy);
+  color: var(--floaty-white);
+}
+
+.adults h2,
+.adults .eyebrow,
+.adults .section-intro {
+  color: var(--floaty-white);
+}
+
+.adults .adult-card {
+  background: #F1E9DD;
+  color: var(--floaty-navy);
+  border: none;
+  padding: 32px;
+  transition: transform 0.3s ease;
+}
+
+.adults .adult-card:hover {
+  transform: translateY(-6px);
+}
+
+.adults .adult-card p {
+  color: #35465C;
+  line-height: 1.7;
+}
+
+.adults .offer-link {
+  margin-top: 32px;
+}
+
+.adults .offer-link .button {
+  background: var(--floaty-white);
+  color: var(--floaty-navy);
+  border-color: var(--floaty-white);
+}
+
+.adults .offer-link .button:hover {
+  background: var(--floaty-beige);
+  border-color: var(--floaty-beige);
+}
+
+/* Animacje przy przewijaniu */
+
+.floaty-reveal {
+  opacity: 0;
+  transition:
+    opacity 0.85s ease,
+    transform 0.85s cubic-bezier(.2,.7,.2,1);
+}
+
+.floaty-reveal.from-left {
+  transform: translateX(-45px);
+}
+
+.floaty-reveal.from-right {
+  transform: translateX(45px);
+}
+
+.floaty-reveal.is-visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Przycisk boczny */
+
+.floaty-sticky {
+  position: fixed;
+  z-index: 999;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  display: block;
+  padding: 20px 11px;
+  background: var(--floaty-navy);
+  color: #FFFFFF;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  writing-mode: vertical-rl;
+  border-radius: 12px 0 0 12px;
+  box-shadow: 0 8px 24px rgba(23,43,73,0.2);
+  transition: background 0.25s ease,
+              padding-right 0.25s ease;
+}
+
+.floaty-sticky:hover {
+  background: #29476D;
+  padding-right: 17px;
+}
+
+/* Urządzenia mobilne */
+
+@media (max-width: 768px) {
+  .brand-lockup .logo img {
+    width: 140px;
+  }
+
+  .brand-lockup .logo {
+    font-size: 23px;
+  }
+
+  .brand-tagline {
+    font-size: 10px;
+  }
+
+  .hero h1 {
+    font-size: clamp(34px, 8vw, 60px);
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-actions .button {
+    text-align: center;
+  }
+
+  .floaty-sticky {
+    top: auto;
+    bottom: 20px;
+    transform: none;
+    writing-mode: horizontal-tb;
+    padding: 12px 15px;
+    font-size: 10px;
+  }
+}
+
+/* Poszanowanie ustawień użytkownika */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .floaty-reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+</style>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  /* Logo i hasło marki */
+
+  const headerLogo = document.querySelector("header .logo");
+  const tagline = document.querySelector(".hero-tagline");
+
+  if (headerLogo) {
+    const brand = document.createElement("div");
+    brand.className = "brand-lockup";
+
+    headerLogo.parentNode.insertBefore(brand, headerLogo);
+    brand.appendChild(headerLogo);
+
+    const image = document.createElement("img");
+    image.src = "logo.webp";
+    image.alt = "FLOATY Studio";
+
+    image.onerror = function () {
+      image.remove();
+    };
+
+    headerLogo.prepend(image);
+
+    if (tagline) {
+      tagline.className = "brand-tagline";
+      brand.appendChild(tagline);
+    }
+  }
+
+  /* Pierwszy ekran */
+
+  const hero = document.querySelector(".hero");
+
+  if (hero) {
+    const heading = hero.querySelector("h1");
+    const subtitle = hero.querySelector(".hero-subtitle");
+    const mainButton = hero.querySelector(".button");
+
+    if (heading) {
+      heading.textContent = "FIND YOUR VOICE";
+    }
+
+    if (subtitle) {
+      subtitle.remove();
+    }
+
+    if (mainButton) {
+      const actions = document.createElement("div");
+      actions.className = "hero-actions";
+
+      mainButton.parentNode.insertBefore(actions, mainButton);
+
+      mainButton.textContent = "ZNAJDŹ SWÓJ KURS";
+      mainButton.href = "#offer";
+      actions.appendChild(mainButton);
+
+      const secondButton = document.createElement("a");
+      secondButton.className = "button secondary";
+      secondButton.href = "#contact";
+      secondButton.textContent = "UMÓW BEZPŁATNĄ ROZMOWĘ";
+
+      actions.appendChild(secondButton);
+    }
+  }
+
+  /* Sekcja WHY FLOATY */
+
+  const why = document.querySelector(".why");
+
+  if (why) {
+    const eyebrow = why.querySelector(".eyebrow");
+
+    if (eyebrow) {
+      eyebrow.remove();
+    }
+  }
+
+  /* Oferta dla młodzieży */
+
+  const teens = document.querySelector("#offer");
+
+  if (teens) {
+    const button = teens.querySelector(".offer-link .button");
+
+    if (button) {
+      button.textContent = "WYBIERZ SWOJE ZAJĘCIA";
+      button.href = "#contact";
+    }
+  }
+
+  /* Oferta dla dorosłych */
+
+  const adults = document.querySelector(".adults");
+
+  if (adults) {
+    adults.id = "adults";
+
+    const intro = adults.querySelector(".section-intro");
+
+    if (intro) {
+      intro.textContent =
+        "Jeśli tylko chcesz swobodniej rozmawiać, rozwijać angielski potrzebny do pracy lub codziennej komunikacji, albo wreszcie chcesz zrobić coś dla siebie, w FLOATY wspólnie znajdziemy drogę dopasowaną do Twoich potrzeb.";
+    }
+
+    const container = adults.querySelector(".container");
+
+    if (container) {
+      const offerLink = document.createElement("div");
+      offerLink.className = "offer-link";
+
+      const button = document.createElement("a");
+      button.className = "button";
+      button.href = "#contact";
+      button.textContent = "WYBIERZ SWOJE ZAJĘCIA";
+
+      offerLink.appendChild(button);
+      container.appendChild(offerLink);
+    }
+  }
+
+  /* Sekcja O MNIE */
+
+  const mentor = document.querySelector("#mentor");
+
+  if (mentor) {
+    const eyebrow = mentor.querySelector(".mentor-copy .eyebrow");
+    const quote = mentor.querySelector(".mentor-quote");
+
+    if (eyebrow) {
+      eyebrow.remove();
+    }
+
+    if (quote) {
+      quote.textContent = quote.textContent
+        .replace(/[„”]/g, "")
+        .trim();
+    }
+  }
+
+  /* Proces współpracy */
+
+  const how = document.querySelector(".how");
+
+  if (how) {
+    const eyebrow = how.querySelector(".eyebrow");
+
+    if (eyebrow) {
+      eyebrow.remove();
+    }
+  }
+
+  /* Kontakt */
+
+  const contact = document.querySelector("#contact");
+
+  if (contact) {
+    const copy = contact.querySelector(".contact-copy");
+    const details = contact.querySelector(".contact-details");
+    const submit = contact.querySelector(
+      'button[type="submit"]'
+    );
+
+    if (copy && details) {
+      const actions = document.createElement("div");
+      actions.className = "offer-link";
+
+      const button = document.createElement("a");
+      button.className = "button";
+      button.href = "#contact-form";
+      button.textContent = "UMÓW BEZPŁATNĄ ROZMOWĘ";
+
+      actions.appendChild(button);
+      copy.insertBefore(actions, details);
+    }
+
+    if (submit) {
+      submit.textContent = "POROZMAWIAJMY";
+    }
+  }
+
+  /* Nowa kolejność sekcji */
+
+  const main = document.querySelector("main");
+
+  if (main) {
+    [teens, adults, contact, mentor, how, why]
+      .forEach(function (section) {
+        if (section) {
+          main.appendChild(section);
+        }
+      });
+  }
+
+  /* Przycisk boczny */
+
+  const sticky = document.createElement("a");
+  sticky.className = "floaty-sticky";
+  sticky.href = "#contact-form";
+  sticky.textContent = "UMÓW SIĘ TERAZ";
+
+  document.body.appendChild(sticky);
+
+  /* Subtelne animacje sekcji */
+
+  if ("IntersectionObserver" in window) {
+    const observer = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      {
+        threshold: 0.12
+      }
+    );
+
+    [teens, adults, contact, mentor, how, why]
+      .forEach(function (section, index) {
+        if (section) {
+          section.classList.add(
+            "floaty-reveal",
+            index % 2 === 0
+              ? "from-left"
+              : "from-right"
+          );
+
+          observer.observe(section);
+        }
+      });
+  }
+
+});
+</script>
 </body>
 </html>
