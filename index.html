@@ -2028,5 +2028,23 @@ header .brand-lockup .logo:not(:has(img)) span {
 }
 </style>
 
+
+<style id="floaty-transparent-logo-fix">
+header .brand-lockup .logo {overflow:visible!important;}
+header .brand-lockup .logo img {
+ background:transparent!important;
+ border-radius:0!important;
+ object-fit:contain!important;
+ width:240px!important;
+ max-width:100%!important;
+ height:88px!important;
+ max-height:88px!important;
+}
+@media(max-width:768px){
+ header .brand-lockup .logo img {
+  width:170px!important;height:65px!important;max-height:65px!important;
+ }
+}
+</style>
 </body>
 </html>
