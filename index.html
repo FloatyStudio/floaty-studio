@@ -1,3 +1,5 @@
+```
+
 
 <!DOCTYPE html>
 <html lang="pl">
@@ -152,58 +154,61 @@
       opacity: .55;
     }
 
-<!-- HERO -->
-<section class="floaty-hero" id="home">
+    /* HERO */
 
-  <div class="floaty-hero-glow"></div>
+    .hero {
+      min-height: 650px;
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      align-items: center;
+      gap: 65px;
+      padding: 75px 0;
+    }
 
-  <div class="floaty-hero-content">
+    .hero h1 {
+      margin: 20px 0 10px;
+      font-size: clamp(55px, 7vw, 88px);
+      letter-spacing: -2px;
+    }
 
-    <p class="floaty-hero-label">
-      FLOATY STUDIO · ENGLISH WITH CONFIDENCE
-    </p>
+    .hero-subtitle {
+      color: var(--navy);
+      font-family: var(--serif);
+      font-size: clamp(23px, 3vw, 32px);
+    }
 
-    <h1>FIND YOUR VOICE</h1>
+    .hero-tagline {
+      margin-top: 24px;
+      color: var(--navy);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
 
-    <p class="floaty-hero-tagline">
-      Przestrzeń Twojego rozwoju!
-    </p>
+    .hero-description {
+      max-width: 500px;
+      margin: 18px 0 30px;
+      color: var(--muted);
+      font-size: 14px;
+    }
 
-    <p class="floaty-hero-description">
-      Angielski dopasowany do Ciebie, Twoich potrzeb i celów.
-      Indywidualne podejście, nauka w Twoim tempie
-      i swoboda komunikacji.
-    </p>
+    .photo-placeholder {
+      min-height: 480px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+      background: var(--beige);
+      color: var(--navy);
+      text-align: center;
+      padding: 30px;
+    }
 
-    <div class="floaty-hero-actions">
-
-      <a class="floaty-hero-primary" href="#contact">
-        UMÓW BEZPŁATNĄ ROZMOWĘ
-        <span>↗</span>
-      </a>
-
-      <a class="floaty-hero-secondary" href="#offer">
-        ZNAJDŹ SWÓJ KURS
-        <span>↓</span>
-      </a>
-
-    </div>
-
-  </div>
-
-  <div class="floaty-hero-wave">
-    <svg viewBox="0 0 1440 130"
-         preserveAspectRatio="none"
-         aria-hidden="true">
-      <path class="floaty-wave-line"
-        d="M0,65 C350,-20 900,180 1440,35"/>
-      <path class="floaty-wave-fill"
-        d="M0,75 C350,-10 900,190 1440,45 L1440,130 L0,130 Z"/>
-    </svg>
-  </div>
-
-</section>
-
+    .photo-placeholder span {
+      font-size: 11px;
+      letter-spacing: 2px;
+    }
 
     /* WHY FLOATY */
 
@@ -621,26 +626,26 @@
   <main>
 
     <!-- HERO -->
-    <section class="container hero" id="home">
-      <div>
-        <p class="eyebrow">FLOATY STUDIO · ENGLISH WITH CONFIDENCE</p>
-        <h1>FIND YOUR<br>VOICE</h1>
-        <p class="hero-subtitle">Odkryj siebie na nowo. Po angielsku.</p>
-        <p class="hero-tagline">Przestrzeń Twojego rozwoju!</p>
-        <p class="hero-description">
-          Angielski dopasowany do Ciebie, Twoich potrzeb i celów.
-          Indywidualne podejście, nauka w Twoim tempie i swoboda komunikacji.
-        </p>
-        <a class="button" href="#why">POZNAJ FLOATY</a>
-      </div>
+<section class="floaty-hero" id="home">
+  <div class="floaty-hero-glow"></div>
+  <div class="floaty-hero-content">
+    <p class="floaty-hero-label">FLOATY STUDIO · ENGLISH WITH CONFIDENCE</p>
+    <h1>FIND YOUR VOICE</h1>
+    <p class="floaty-hero-tagline">Przestrzeń Twojego rozwoju!</p>
+    <p class="floaty-hero-description">Angielski dopasowany do Ciebie, Twoich potrzeb i celów. Indywidualne podejście, nauka w Twoim tempie i swoboda komunikacji.</p>
+    <div class="floaty-hero-actions">
+      <a class="floaty-hero-primary" href="#contact">UMÓW BEZPŁATNĄ ROZMOWĘ <span>↗</span></a>
+      <a class="floaty-hero-secondary" href="#offer">ZNAJDŹ SWÓJ KURS <span>↓</span></a>
+    </div>
+  </div>
+  <div class="floaty-hero-wave" aria-hidden="true">
+    <svg viewBox="0 0 1440 130" preserveAspectRatio="none">
+      <path d="M0,75 C350,-10 900,190 1440,45 L1440,130 L0,130 Z"/>
+    </svg>
+  </div>
+</section>
 
-      <div class="photo-placeholder">
-        <span>YOUR PHOTO HERE</span>
-        <span>FLOATY STUDIO</span>
-      </div>
-    </section>
-
-    <!-- WHY FLOATY -->
+<!-- WHY FLOATY -->
     <section class="section why" id="why">
       <div class="container">
         <p class="eyebrow">WHY FLOATY?</p>
@@ -1821,471 +1826,28 @@ document.addEventListener("DOMContentLoaded", function() {
 
 });
 </script>
-  <style>
-
-/* ===== FLOATY — NOWY HERO ===== */
-
-main .floaty-hero {
-  position: relative;
-  isolation: isolate;
-  overflow: hidden;
-
-  min-height: calc(100svh - 100px);
-
-  display: grid;
-  place-items: center;
-
-  padding: 100px 24px 150px;
-
-  background:
-    radial-gradient(
-      ellipse at 50% 45%,
-      #29476D 0%,
-      #172B49 48%,
-      #101F35 100%
-    );
-
-  color: #F7F5F0;
-}
-
-/* Subtelne światło w tle */
-
-.floaty-hero-glow {
-  position: absolute;
-  z-index: -1;
-
-  width: 65%;
-  height: 65%;
-
-  border-radius: 50%;
-
-  background: #D7B990;
-  opacity: 0.06;
-  filter: blur(100px);
-
-  animation: floatyGlow 8s ease-in-out infinite alternate;
-}
-
-/* Centralna kompozycja */
-
-.floaty-hero-content {
-  width: min(100%, 1100px);
-  text-align: center;
-
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
-
-/* Napis nad nagłówkiem */
-
-.floaty-hero-label {
-  margin-bottom: 28px;
-
-  color: #D7B990;
-
-  font-size: 13px;
-  font-weight: 700;
-  letter-spacing: 0.25em;
-
-  animation: floatyHeroEnter 0.9s ease both;
-}
-
-/* Główny nagłówek */
-
-main .floaty-hero h1 {
-  margin: 0;
-
-  color: #F7F5F0;
-
-  font-size: clamp(52px, 8.5vw, 125px);
-  line-height: 0.95;
-
-  letter-spacing: -0.035em;
-
-  animation: floatyHeroEnter 1.1s 0.15s ease both;
-}
-
-/* Hasło marki */
-
-.floaty-hero-tagline {
-  margin-top: 30px;
-
-  color: #F7F5F0;
-
-  font-size: clamp(21px, 2.5vw, 34px);
-  font-weight: 600;
-
-  animation: floatyHeroEnter 1.1s 0.3s ease both;
-}
-
-/* Opis */
-
-.floaty-hero-description {
-  max-width: 650px;
-
-  margin-top: 18px;
-
-  color: #E9DFD0;
-
-  font-size: clamp(16px, 1.5vw, 20px);
-  line-height: 1.7;
-
-  animation: floatyHeroEnter 1.1s 0.45s ease both;
-}
-
-/* Przyciski */
-
-.floaty-hero-actions {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-
-  gap: 25px;
-
-  margin-top: 42px;
-
-  animation: floatyHeroEnter 1.1s 0.6s ease both;
-}
-
-.floaty-hero-primary {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-
-  gap: 18px;
-
-  min-height: 64px;
-
-  padding: 18px 34px;
-
-  background: #F7F5F0;
-  color: #172B49;
-
-  border: 1px solid #F7F5F0;
-  border-radius: 50px;
-
-  font-size: 15px;
-  font-weight: 800;
-  letter-spacing: 0.04em;
-
-  text-decoration: none;
-
-  animation: floatyPrimaryPulse 3s ease-in-out infinite;
-
-  transition:
-    background 0.35s ease,
-    color 0.35s ease,
-    transform 0.35s ease;
-}
-
-.floaty-hero-primary:hover {
-  background: #D7B990;
-  color: #172B49;
-  transform: translateY(-4px);
-}
-
-.floaty-hero-secondary {
-  color: #F7F5F0;
-
-  font-size: 13px;
-  font-weight: 700;
-  letter-spacing: 0.12em;
-
-  text-decoration: none;
-
-  transition: color 0.3s ease;
-}
-
-.floaty-hero-secondary:hover {
-  color: #D7B990;
-}
-
-/* Płynne przejście do jasnej strony */
-
-.floaty-hero-wave {
-  position: absolute;
-  bottom: -1px;
-  left: 0;
-
-  width: 100%;
-  height: 100px;
-
-  pointer-events: none;
-}
-
-.floaty-hero-wave svg {
-  display: block;
-
-  width: 100%;
-  height: 100%;
-}
-
-.floaty-wave-fill {
-  fill: #F7F5F0;
-}
-
-.floaty-wave-line {
-  fill: none;
-  stroke: #D7B990;
-  stroke-width: 2;
-  opacity: 0.7;
-}
-
-/* ANIMACJE */
-
-@keyframes floatyHeroEnter {
-  from {
-    opacity: 0;
-    transform: translateY(45px);
-  }
-
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-@keyframes floatyGlow {
-  from {
-    transform: translate(-15%, 10%) scale(0.85);
-  }
-
-  to {
-    transform: translate(15%, -10%) scale(1.2);
-  }
-}
-
-@keyframes floatyPrimaryPulse {
-  0%, 100% {
-    box-shadow: 0 0 0 0 rgba(247,245,240,0);
-  }
-
-  50% {
-    box-shadow: 0 0 0 10px rgba(247,245,240,0.18);
-  }
-}
-
-/* TELEFON */
-
-@media (max-width: 768px) {
-  main .floaty-hero {
-    min-height: calc(100svh - 120px);
-
-    padding: 75px 22px 125px;
-  }
-
-  main .floaty-hero h1 {
-    font-size: clamp(42px, 10vw, 70px);
-  }
-
-  .floaty-hero-label {
-    font-size: 10px;
-    letter-spacing: 0.16em;
-  }
-
-  .floaty-hero-primary {
-    min-height: 56px;
-    padding: 15px 24px;
-    font-size: 13px;
-  }
-
-  .floaty-hero-wave {
-    height: 65px;
-  }
-}
-
-/* Dostępność */
-
-@media (prefers-reduced-motion: reduce) {
-  .floaty-hero * {
-    animation: none !important;
-  }
-}
-
-</style>
-  <style>
-.floaty-hero {
-  position: relative;
-  min-height: calc(100svh - 100px);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  overflow: hidden;
-  padding: 100px 24px 150px;
-  background: linear-gradient(145deg, #172B49 0%, #233E60 55%, #172B49 100%);
-  text-align: center;
-  isolation: isolate;
-}
-
-.floaty-hero-glow {
-  position: absolute;
-  width: 650px;
-  height: 650px;
-  border-radius: 50%;
-  background: rgba(233, 223, 208, 0.13);
-  filter: blur(120px);
-  pointer-events: none;
-  z-index: -1;
-}
-
-.floaty-hero-content {
-  position: relative;
-  z-index: 2;
-  max-width: 1200px;
-}
-
-.floaty-hero-label {
-  color: #E9DFD0;
-  font-family: Manrope, sans-serif;
-  font-size: 13px;
-  letter-spacing: 3px;
-  animation: floatyHeroEnter 0.9s ease both;
-}
-
-.floaty-hero h1 {
-  margin: 20px 0 10px;
-  color: #F7F5F0;
-  font-family: "DM Serif Display", serif;
-  font-size: clamp(44px, 8vw, 120px);
-  font-weight: 400;
-  line-height: 1;
-  white-space: nowrap;
-  animation: floatyHeroEnter 1s ease 0.15s both;
-}
-
-.floaty-hero-tagline {
-  margin: 22px 0;
-  color: #E9DFD0;
-  font-family: "DM Serif Display", serif;
-  font-size: clamp(25px, 4vw, 42px);
-  animation: floatyHeroEnter 1s ease 0.3s both;
-}
-
-.floaty-hero-description {
-  max-width: 670px;
-  margin: 0 auto;
-  color: #FFFFFF;
-  font-family: Manrope, sans-serif;
-  font-size: 19px;
-  line-height: 1.8;
-  animation: floatyHeroEnter 1s ease 0.45s both;
-}
-
-.floaty-hero-actions {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 16px;
-  margin-top: 40px;
-  animation: floatyHeroEnter 1s ease 0.6s both;
-}
-
-.floaty-hero-actions a {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 14px;
-  padding: 18px 26px;
-  border-radius: 100px;
-  font-family: Manrope, sans-serif;
-  font-size: 13px;
-  font-weight: 700;
-  text-decoration: none;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.floaty-hero-actions a:hover {
-  transform: translateY(-4px);
-}
-
-.floaty-hero-primary {
-  background: #E9DFD0;
-  color: #172B49;
-  box-shadow: 0 0 30px rgba(233, 223, 208, 0.3);
-}
-
-.floaty-hero-primary:hover {
-  box-shadow: 0 0 45px rgba(233, 223, 208, 0.55);
-}
-
-.floaty-hero-secondary {
-  border: 1px solid rgba(255,255,255,0.65);
-  color: #FFFFFF;
-  background: transparent;
-}
-
-.floaty-hero-secondary:hover {
-  background: rgba(255,255,255,0.12);
-}
-
-.floaty-hero-wave {
-  position: absolute;
-  bottom: -2px;
-  left: 0;
-  width: 100%;
-  line-height: 0;
-  pointer-events: none;
-}
-
-.floaty-hero-wave svg {
-  display: block;
-  width: 100%;
-  height: auto;
-  min-height: 65px;
-}
-
-.floaty-hero-wave path {
-  fill: #F7F5F0;
-}
-
-@keyframes floatyHeroEnter {
-  from {
-    opacity: 0;
-    transform: translateY(35px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-@media (max-width: 768px) {
-  .floaty-hero {
-    min-height: calc(90svh - 80px);
-    padding: 85px 18px 130px;
-  }
-
-  .floaty-hero h1 {
-    font-size: clamp(29px, 8vw, 58px);
-  }
-
-  .floaty-hero-label {
-    font-size: 10px;
-    letter-spacing: 2px;
-  }
-
-  .floaty-hero-description {
-    font-size: 16px;
-  }
-
-  .floaty-hero-actions {
-    flex-direction: column;
-  }
-
-  .floaty-hero-actions a {
-    width: 100%;
-    max-width: 310px;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .floaty-hero * {
-    animation: none !important;
-    transition: none !important;
-  }
-}
+<style>
+.floaty-hero{position:relative;min-height:calc(100vh - 100px);display:flex;align-items:center;justify-content:center;overflow:hidden;padding:100px 24px 150px;background:linear-gradient(145deg,#172B49 0%,#233E60 55%,#172B49 100%);text-align:center;isolation:isolate}
+.floaty-hero-glow{position:absolute;width:650px;height:650px;border-radius:50%;background:rgba(233,223,208,.13);filter:blur(120px);pointer-events:none;z-index:-1}
+.floaty-hero-content{position:relative;z-index:2;max-width:1200px}
+.floaty-hero-label{color:#E9DFD0;font-family:Manrope,sans-serif;font-size:13px;letter-spacing:3px;animation:floatyHeroEnter .9s ease both}
+.floaty-hero h1{margin:20px 0 10px;color:#F7F5F0;font-family:"DM Serif Display",serif;font-size:clamp(44px,8vw,120px);font-weight:400;line-height:1;white-space:nowrap;animation:floatyHeroEnter 1s ease .15s both}
+.floaty-hero-tagline{margin:22px 0;color:#E9DFD0;font-family:"DM Serif Display",serif;font-size:clamp(25px,4vw,42px);animation:floatyHeroEnter 1s ease .3s both}
+.floaty-hero-description{max-width:670px;margin:0 auto;color:#fff;font-family:Manrope,sans-serif;font-size:19px;line-height:1.8;animation:floatyHeroEnter 1s ease .45s both}
+.floaty-hero-actions{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:16px;margin-top:40px;animation:floatyHeroEnter 1s ease .6s both}
+.floaty-hero-actions a{display:inline-flex;align-items:center;justify-content:center;gap:14px;padding:18px 26px;border-radius:100px;font-family:Manrope,sans-serif;font-size:13px;font-weight:700;text-decoration:none;transition:transform .3s ease,box-shadow .3s ease,background .3s ease}
+.floaty-hero-actions a:hover{transform:translateY(-4px)}
+.floaty-hero-primary{background:#E9DFD0;color:#172B49;box-shadow:0 0 30px rgba(233,223,208,.3)}
+.floaty-hero-primary:hover{box-shadow:0 0 45px rgba(233,223,208,.55)}
+.floaty-hero-secondary{border:1px solid rgba(255,255,255,.65);color:#fff;background:transparent}
+.floaty-hero-secondary:hover{background:rgba(255,255,255,.12)}
+.floaty-hero-wave{position:absolute;bottom:-2px;left:0;width:100%;height:90px;line-height:0;pointer-events:none}
+.floaty-hero-wave svg{display:block;width:100%;height:100%}
+.floaty-hero-wave path{fill:#F7F5F0}
+@keyframes floatyHeroEnter{from{opacity:0;transform:translateY(35px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:768px){.floaty-hero{min-height:calc(90vh - 80px);padding:85px 18px 130px}.floaty-hero h1{font-size:clamp(29px,7.5vw,58px)}.floaty-hero-label{font-size:10px;letter-spacing:2px}.floaty-hero-description{font-size:16px}.floaty-hero-actions{flex-direction:column}.floaty-hero-actions a{width:100%;max-width:310px}}
+@media(prefers-reduced-motion:reduce){.floaty-hero *{animation:none!important;transition:none!important}}
 </style>
 </body>
 </html>
+```
