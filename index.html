@@ -1,6 +1,3 @@
-```
-
-
 <!DOCTYPE html>
 <html lang="pl">
 <head>
@@ -649,7 +646,7 @@
     <section class="section why" id="why">
       <div class="container">
         <p class="eyebrow">WHY FLOATY?</p>
-        <h2 class="why-heading">Space to grow.<br>A way to be you.</h2>
+        <h2 class="why-heading">Space to grow. Freedom to be you.</h2>
         <p class="section-intro">
           W FLOATY nie ma jednego schematu nauki.
           Jest Twoja droga, Twoje potrzeby i Twój potencjał.
@@ -700,7 +697,7 @@
     <section class="section" id="offer">
       <div class="container">
         <p class="eyebrow">ENGLISH FOR TEENS</p>
-        <h2>Your goals. Your path.<br>Your progress.</h2>
+        <h2>Your goals. Your path. Your progress.</h2>
         <p class="section-intro">
           Niezależnie od tego, czy chcesz rozwinąć angielski,
           przygotować się do egzaminu czy poczuć większą swobodę
@@ -767,7 +764,7 @@
     <section class="section adults">
       <div class="container">
         <p class="eyebrow">ENGLISH FOR ADULTS</p>
-        <h2>Make English<br>work for you.</h2>
+        <h2>Make English work for you.</h2>
         <p class="section-intro">
           Niezależnie od tego, czy chcesz swobodniej rozmawiać,
           rozwijać angielski zawodowy, czy po prostu poczuć się
@@ -1855,7 +1852,7 @@ main .eyebrow{color:#E9DFD0}
 #offer,.adults{background:linear-gradient(90deg,rgba(233,223,208,.035),rgba(233,223,208,.085),rgba(233,223,208,.035))!important}
 #offer .eyebrow,.adults .eyebrow{font-size:clamp(28px,4vw,48px);font-weight:700;letter-spacing:.035em;margin-bottom:16px}
 #offer h2,.adults h2{font-size:clamp(30px,4vw,52px);color:#E9DFD0}
-#offer .programmes,.adults .adult-programmes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:40px}
+#offer .programmes,.adults .adult-programs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:40px}
 #offer .programme,.adults .adult-card{position:relative;display:flex;flex-direction:column;min-height:290px;padding:34px;background:#E9DFD0;color:#172B49;border:0;border-radius:4px;box-shadow:0 12px 30px rgba(0,0,0,.12)}
 #offer .programme:nth-child(even),.adults .adult-card:nth-child(even){background:#F7F5F0}
 #offer .programme h3,.adults .adult-card h3{color:#172B49;font-size:clamp(22px,2.4vw,32px);line-height:1.15;margin:10px 0}
@@ -1886,7 +1883,7 @@ main .offer-link .button:hover{background:#F7F5F0;color:#172B49}
 .floaty-item.floaty-wait{opacity:0;transform:translateY(45px)}
 .floaty-item.floaty-show{opacity:1;transform:translateY(0)}
 #offer .programme.floaty-show:hover,.adults .adult-card.floaty-show:hover,.why .pillar.floaty-show:hover{transform:translateY(-7px);box-shadow:0 18px 38px rgba(0,0,0,.22)}
-@media(max-width:768px){#offer,.adults,.why,.how,#mentor,.contact{padding-top:55px;padding-bottom:55px}#offer .programmes,.adults .adult-programmes,.why .pillars,.how .steps{grid-template-columns:1fr}#offer .programme,.adults .adult-card{min-height:0;padding:24px}#offer .programme p,.adults .adult-card p{font-size:16px}}
+@media(max-width:768px){#offer,.adults,.why,.how,#mentor,.contact{padding-top:55px;padding-bottom:55px}#offer .programmes,.adults .adult-programs,.why .pillars,.how .steps{grid-template-columns:1fr}#offer .programme,.adults .adult-card{min-height:0;padding:24px}#offer .programme p,.adults .adult-card p{font-size:16px}}
 @media(prefers-reduced-motion:reduce){.floaty-item,.floaty-item.floaty-wait,.floaty-item.floaty-show{opacity:1!important;transform:none!important;transition:none!important}}
 </style>
 <script>
@@ -1920,6 +1917,116 @@ header .brand-tagline {margin-top:0;}
 .floaty-sticky:hover {background:#fff4e3;}
 </style>
 
+
+<style id="floaty-design-refinement">
+/* Rounded controls and cards */
+a.button, button.button, .contact-form button,
+.floaty-hero-primary, .floaty-hero-secondary, .floaty-sticky {
+  border-radius:999px !important;
+  display:inline-flex; align-items:center; justify-content:center;
+  text-align:center;
+}
+.contact-form input,.contact-form select,.contact-form textarea {
+  border-radius:12px !important;
+}
+#offer .programme,.adults .adult-card,.why .pillar,.how .step {
+  border-radius:22px !important;
+}
+/* Hero text break */
+.floaty-hero-description {max-width:760px;}
+/* Desktop headings: fit one line within the page */
+#offer h2,.adults h2,.why .why-heading {
+  width:100%; max-width:none;
+  font-size:clamp(24px,3.55vw,52px);
+  white-space:nowrap; line-height:1.15;
+}
+#offer h2 {font-size:clamp(24px,3.35vw,48px);}
+.why .section-intro {
+  max-width:none;
+  font-size:clamp(14px,1.35vw,20px);
+}
+.adults .section-intro {
+  max-width:900px;
+  margin-left:auto;margin-right:auto;
+  text-align:justify;
+  text-align-last:center;
+}
+/* Three equal adult cards, third on the right */
+.adults .adult-programs {
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  align-items:stretch;
+}
+.adults .adult-card {min-width:0;}
+.adults .adult-card p {overflow-wrap:anywhere;}
+/* Lighter navy steps */
+.how .step {border:1px solid rgba(233,223,208,.18);}
+.how .step:nth-child(1){background:#29466c;}
+.how .step:nth-child(2){background:#34557e;}
+.how .step:nth-child(3){background:#40638d;}
+.how .step:nth-child(4){background:#4b6f98;}
+.how .step-number,.how .step h3,.how .step p {color:#fff;}
+/* Mentor copy centered and enlarged */
+#mentor .mentor-grid {
+  display:flex; flex-direction:column; align-items:center;
+  gap:36px;
+}
+#mentor .mentor-copy {width:100%;max-width:none;text-align:center;}
+#mentor .mentor-copy h2 {
+  width:100%;max-width:none;
+  font-size:clamp(18px,2.65vw,38px);
+  white-space:nowrap;line-height:1.2;
+}
+#mentor .mentor-copy p {
+  max-width:900px;margin-left:auto;margin-right:auto;
+  font-size:clamp(18px,1.65vw,23px);line-height:1.75;
+}
+#mentor .photo-placeholder {width:min(100%,520px);}
+@media(max-width:850px){
+  #offer h2,.adults h2,.why .why-heading,#mentor .mentor-copy h2 {
+    white-space:normal;
+  }
+  .adults .adult-programs {grid-template-columns:repeat(2,minmax(0,1fr));}
+  .adults .adult-card:last-child {grid-column:1/-1;width:calc((100% - 22px)/2);justify-self:center;}
+}
+@media(max-width:600px){
+  #offer h2,.adults h2,.why .why-heading {font-size:clamp(27px,6.5vw,36px);}
+  #mentor .mentor-copy h2 {font-size:clamp(25px,6vw,34px);}
+  .why .section-intro {font-size:16px;}
+  .adults .adult-programs {grid-template-columns:1fr;}
+  .adults .adult-card:last-child {grid-column:auto;width:100%;}
+  .floaty-hero-actions a {max-width:100%;}
+}
+</style>
+
+
+<style id="floaty-logo-heading-fix">
+header .brand-lockup .logo:not(:has(img)) {
+  font-family:Georgia,serif;
+  font-size:clamp(25px,3vw,40px);
+  line-height:.9;
+  color:#172B49;
+  font-weight:bold;
+  text-decoration:none;
+}
+header .brand-lockup .logo:not(:has(img)) span {
+  display:block;
+  font-family:Arial,sans-serif;
+  font-size:.25em;
+  letter-spacing:.45em;
+  margin-top:.5em;
+}
+.why h2.why-heading {
+  width:100%;
+  max-width:none;
+  font-size:clamp(22px,3.2vw,48px);
+  white-space:nowrap;
+  line-height:1.15;
+  letter-spacing:-.02em;
+}
+@media(max-width:600px){
+  .why h2.why-heading {white-space:normal;font-size:clamp(26px,6.5vw,36px);}
+}
+</style>
+
 </body>
 </html>
-```
