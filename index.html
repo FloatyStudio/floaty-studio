@@ -917,7 +917,7 @@
           </div>
         </div>
 
-        <form class="contact-form" id="contact-form">
+      <form class="contact-form" id="contact-form" action="https://formspree.io/f/xaejapqp" method="POST">
           <h3>LET'S CONNECT</h3>
           <p>
             Wypełnij formularz, a skontaktujemy się z Tobą,
@@ -972,7 +972,7 @@
           </div>
 
           <label class="consent">
-            <input type="checkbox" required>
+          <input type="checkbox" name="consent" value="Tak" required>
             <span>
               Wyrażam zgodę na przetwarzanie moich danych osobowych
               w celu udzielenia odpowiedzi na zapytanie.
@@ -992,12 +992,6 @@
     <p>© 2026 FLOATY Studio. All rights reserved.</p>
   </footer>
 
-  <script>
-    document.getElementById("contact-form").addEventListener("submit", function(event) {
-      event.preventDefault();
-      alert("Formularz jest jeszcze w trakcie konfiguracji. Wkrótce będzie można wysyłać wiadomości bezpośrednio ze strony.");
-    });
-  </script>
 <style>
 /* ===== FLOATY STUDIO — aktualizacja projektu ===== */
 
