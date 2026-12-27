@@ -995,6 +995,7 @@
           </label>
 
           <button class="button" type="submit">WYŚLIJ WIADOMOŚĆ</button>
+        <p id="form-status" role="status"></p>
         </form>
       </div>
     </section>
@@ -2052,6 +2053,49 @@ header .brand-lockup .logo img {
 </style>
 <style>
 .adult-price { margin: 28px auto 0; text-align:center; font-weight:700; font-size:clamp(20px,2.2vw,28px); }
+  #form-status {
+  margin-top: 16px;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.5;
+}
 </style>
+  <script>
+const contactForm = document.getElementById("contact-form");
+const formStatus = document.getElementById("form-status");
+
+contactForm.addEventListener("submit", async function(event) {
+  event.preventDefault();
+
+  const button = contactForm.querySelector('button[type="submit"]');
+  button.disabled = true;
+  formStatus.textContent = "Wysyłanie wiadomości...";
+
+  try {
+    const response = await fetch(contactForm.action, {
+      method: "POST",
+      body: new FormData(contactForm),
+      headers: {
+        "Accept": "application/json"
+      }
+    });
+
+    if (response.ok) {
+      contactForm.reset();
+      formStatus.textContent =
+        "Dziękuję za wiadomość! Odpowiem najszybciej, jak to możliwe.";
+      formStatus.style.color = "#6b5947";
+    } else {
+      formStatus.textContent =
+        "Nie udało się wysłać wiadomości. Spróbuj ponownie.";
+    }
+  } catch (error) {
+    formStatus.textContent =
+      "Wystąpił błąd połączenia. Spróbuj ponownie.";
+  }
+
+  button.disabled = false;
+});
+</script>
 </body>
 </html>
