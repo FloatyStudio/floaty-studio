@@ -634,7 +634,6 @@ html { scroll-padding-top: 145px; }
 html, body { overflow-x: clip; }
 header { position: sticky; top: 0; z-index: 1000; }
 main > section { scroll-margin-top: 145px; min-width: 0; }
-.floaty-reveal, .floaty-reveal.from-left, .floaty-reveal.from-right, .floaty-item, .floaty-wait, .floaty-show { transform: none !important; opacity: 1 !important; }
 .why .pillar h3 { font-size: clamp(24px, 2.8vw, 36px); line-height: 1.15; }
 .mentor-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important; gap: clamp(30px,5vw,75px); align-items: start; }
 .photo-placeholder { width: 100%; min-height: 620px; aspect-ratio: 3 / 4; }
@@ -675,6 +674,31 @@ main > section { scroll-margin-top: 0; min-width: 0; }
 .floaty-sticky {visibility:hidden!important;opacity:0!important;pointer-events:none!important;transform:translateX(110%)!important;transition:opacity .25s,transform .25s!important;}
 .floaty-sticky.floaty-after-hero {visibility:visible!important;opacity:1!important;pointer-events:auto!important;transform:translateX(0)!important;}
 @media(max-width:850px){.floaty-hero{grid-template-columns:1fr;text-align:center;padding:55px 6% 110px;gap:35px;}.floaty-hero-content{margin:auto;}.floaty-hero h1{font-size:clamp(36px,8vw,64px);}.floaty-hero-actions{justify-content:center;}.floaty-hero-photo{justify-self:center;max-width:360px;}.floaty-sticky.floaty-after-hero{transform:none!important;}}
+</style><style>
+/* FLOATY: płynne animacje przy przewijaniu w obu kierunkach */
+.floaty-scroll-item {
+  transition: opacity .72s ease, translate .72s cubic-bezier(.22,.7,.25,1);
+  transition-delay: var(--floaty-delay, 0ms);
+  translate: 0 0;
+  opacity: 1;
+}
+.floaty-scroll-item.floaty-scroll-hidden {
+  opacity: 0;
+  translate: var(--floaty-x, 0px) 28px;
+  transition-delay: 0ms;
+  pointer-events: none;
+}
+@media (max-width: 760px) {
+  .floaty-scroll-item.floaty-scroll-hidden { translate: 0 20px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .floaty-scroll-item, .floaty-scroll-item.floaty-scroll-hidden {
+    opacity: 1 !important;
+    translate: none !important;
+    transition: none !important;
+    pointer-events: auto !important;
+  }
+}
 </style></head>
 <body>
 <header>
@@ -831,7 +855,6 @@ main > section { scroll-margin-top: 0; min-width: 0; }
 </section><section class="section faq" id="faq"><div class="container"><h2>Pytania o lekcje angielskiego online</h2><h3>Dla dorosłych</h3><details><summary>Uczę się angielskiego od lat, a nadal nie mówię. Dlaczego?</summary><p>W FLOATY stawiam na mówienie. Na zajęciach wykorzystasz w praktyce to, co już wiesz, i krok po kroku przejdziesz od rozumienia do mówienia. Poszukamy też przyczyny blokady, bo kiedy ją usuniemy, łatwiej będzie Ci mówić swobodnie.</p></details><details><summary>Boję się popełniać błędy.</summary><p>Dlatego dostajesz ode mnie informację zwrotną, a nie ocenę. Popełniaj je śmiało, bo to część nauki. Razem sprawdzimy, skąd bierze się dany błąd i jak go unikać w przyszłości.</p></details><details><summary>Jak uczyć się angielskiego, kiedy nie mam czasu?</summary><p>Zastanów się, dlaczego chcesz się uczyć angielskiego. Kurs to nie tylko spotkania. Aby robić postępy, potrzebujesz też ćwiczyć i powtarzać między lekcjami. Jeśli teraz nie masz na to przestrzeni, to w porządku. Kiedy poczujesz, że to dobry moment, chętnie rozpocznę z Tobą tę drogę.</p></details><details><summary>Czy lekcje angielskiego online są skuteczne?</summary><p>Znajdź wygodne miejsce i zadbaj o to, żeby nikt Ci nie przeszkadzał. Liczy się to, jak się uczysz. Moje metody pozwalają rozwijać umiejętności językowe także podczas zajęć online. Wspólnie sprawdzimy, czy taka forma nauki odpowiada Twoim potrzebom.</p></details><details><summary>Dlaczego FLOATY tyle kosztuje?</summary><p>Dostajesz indywidualny plan, całą moją uwagę i sprawdzone metody, a uczysz się w swoim tempie. W FLOATY Ty jesteś na pierwszym miejscu. Twój komfort jest dla mnie najważniejszy, a Twoje cele stają się naszymi wspólnymi.</p></details><details><summary>Nauka angielskiego już kiedyś mi nie wyszła.</summary><p>Ciekawe, co było tego przyczyną. Bardzo chętnie o tym porozmawiam. Razem poszukamy rozwiązania. Nie będę składać pustych obietnic. Wierzę w swoje metody i chcę Ci pokazać w praktyce, jak działają.</p></details><details><summary>Nie wiem, czy Twój styl nauczania jest dla mnie.</summary><p>To zupełnie w porządku! Spróbujmy i zobaczysz, jak się z tym czujesz. Zrobię wszystko, żebyś czuł/a się u mnie komfortowo.</p></details><h3>Dla młodzieży i przed egzaminami</h3><details><summary>Uczę się gramatyki i nadal jej nie rozumiem.</summary><p>Słyszę to częściej, niż myślisz. Czy ktoś pokazał Ci już logiczne powiązania między konstrukcjami i czasami? Jeśli nie, nic dziwnego, że wciąż się gubisz. Zapraszam Cię na lekcje, na których spojrzysz na gramatykę z innej strony.</p></details><details><summary>Dlaczego znam słówka, ale nie umiem ich użyć?</summary><p>To całkiem normalne! Masz już bazę, teraz czas wykorzystać ją w praktyce. Jeśli chcesz to zmienić, wybierz swój kurs. Pomogę Ci zacząć wyrażać siebie po angielsku.</p></details><details><summary>Jak poradzić sobie ze stresem przed egzaminem z angielskiego?</summary><p>Z mojego doświadczenia wynika, że im mniejsze masz poczucie przygotowania, tym większy stres. Pokażę Ci, jak rozwiązywać zadania i mądrze zarządzać czasem, żeby na egzaminie w pełni wykorzystać swoją wiedzę.</p></details><details><summary>Nie chcę kolejnych nudnych lekcji angielskiego.</summary><p>Uwierz mi, że też tego nie chcę! Dlatego stale udoskonalam przebieg zajęć, zaskakuję różnymi aktywnościami i reaguję, kiedy czujesz, że coś nie jest dla Ciebie. To Ty jesteś tutaj najważniejszą osobą.</p></details><h3>Dla rodziców</h3><details><summary>Jak sprawdzić, czy moje dziecko robi postępy w nauce angielskiego?</summary><p>Każdy uczeń dostaje informację zwrotną na koniec lekcji. Chętnie podzielę się nią także z Tobą, kiedy tylko zechcesz.</p></details><details><summary>Czym lekcje angielskiego w FLOATY różnią się od korepetycji?</summary><p>Przyjmuję niewielu uczniów jednocześnie, żeby poświęcić Twojemu dziecku pełną uwagę i nie przeoczyć niczego ważnego. Na pierwszym miejscu stawiam dziecko, jego komfort, cele i indywidualne potrzeby. A wszystko to w bezpiecznej przestrzeni, bez wychodzenia z domu.</p></details><details><summary>Skąd będę wiedzieć, czego uczy się moje dziecko?</summary><p>Utrzymuję kontakt z rodzicami, żeby byli na bieżąco z postępami. Chętnie porozmawiam z Tobą o Twoim dziecku i odpowiem na wszystkie pytania.</p></details><details><summary>A jeśli moje dziecko nie osiągnie oczekiwanego wyniku?</summary><p>Rozumiem Twoje obawy. Po każdej lekcji przekazuję dziecku informację zwrotną, obserwuję postępy i sprawdzam, jak blisko celu jesteśmy. Gdy na zajęciach pojawia się trudność, reaguję od razu, żeby ją rozwiązać i iść dalej.</p></details><a class="button" href="#contact">Umów bezpłatną rozmowę</a></div></section><section class="section contact" id="contact">
 <div class="container contact-layout"><h2>Zrób pierwszy krok. Znajdź swój głos!</h2>
 <div class="contact-copy">
-
 <p>Masz pytania lub chcesz zacząć? Napisz do mnie. Nie musisz jeszcze wiedzieć, który kurs wybrać. Ustalimy to podczas bezpłatnej rozmowy online (15–20 min).</p><p>Prowadzę lekcje angielskiego online dla osób z całej Polski.</p><div class="contact-details">
 <p><strong>E-MAIL</strong><br/>
 <a href="mailto:hello@floatystudio.pl">hello@floatystudio.pl</a>
@@ -1301,19 +1324,6 @@ document.addEventListener("DOMContentLoaded", function () {
     const submit = contact.querySelector(
       'button[type="submit"]'
     );
-
-    if (copy && details) {
-      const actions = document.createElement("div");
-      actions.className = "offer-link";
-
-      const button = document.createElement("a");
-      button.className = "button";
-      button.href = "#contact-form";
-      button.textContent = "UMÓW BEZPŁATNĄ ROZMOWĘ";
-
-      actions.appendChild(button);
-      copy.insertBefore(actions, details);
-    }
 
     if (submit) {
       submit.textContent = "POROZMAWIAJMY";
@@ -1910,5 +1920,55 @@ document.addEventListener('DOMContentLoaded',()=>{
  const hero=document.querySelector('#home'),sticky=document.querySelector('.floaty-sticky');
  const update=()=>{if(hero&&sticky)sticky.classList.toggle('floaty-after-hero',hero.getBoundingClientRect().bottom<= (document.querySelector('header')?.offsetHeight||0));};update();window.addEventListener('scroll',update,{passive:true});window.addEventListener('resize',update);
 
-});</script></body>
+});</script><script>
+document.addEventListener('DOMContentLoaded', () => {
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+  if (reduce.matches || !('IntersectionObserver' in window)) return;
+  const groups = [
+    ['#offer .container > h2, #offer .section-intro, .adults .container > h2, .adults .section-intro', 0],
+    ['.programme, .adult-card, .step, .pillar', 70],
+    ['.offer-link, .adult-price, .how-closing', 0],
+    ['.how .container > h2, .how .section-intro, .why .container > h2, .why .eyebrow', 0],
+    ['#mentor .mentor-copy > *, #mentor .photo-placeholder', 0],
+    ['#faq .container > h2, #faq .container > h3, #faq details', 0],
+    ['#contact .container > h2', 0],
+    ['#contact .contact-copy > *, #contact .contact-form > *', 0]
+  ];
+  const items = new Set();
+  groups.forEach(([selector, delay]) => {
+    const nodes = [...document.querySelectorAll(selector)];
+    nodes.forEach((el, i) => {
+      if (items.has(el)) return;
+      items.add(el);
+      el.classList.add('floaty-scroll-item');
+      el.style.setProperty('--floaty-delay', `${(i % 4) * delay}ms`);
+      if (el.matches('.programme, .adult-card, .step, .pillar')) {
+        el.style.setProperty('--floaty-x', i % 2 ? '18px' : '-18px');
+      }
+    });
+  });
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      const el = entry.target;
+      if (entry.isIntersecting) {
+        el.dataset.floatyEntered = 'true';
+        el.classList.remove('floaty-scroll-hidden');
+      } else if (el.dataset.floatyEntered === 'true') {
+        el.classList.add('floaty-scroll-hidden');
+      }
+    });
+  }, {threshold: 0, rootMargin: '0px 0px -8% 0px'});
+  items.forEach(el => {
+    const rect = el.getBoundingClientRect();
+    if (rect.top >= window.innerHeight * .92) el.classList.add('floaty-scroll-hidden');
+    observer.observe(el);
+  });
+  reduce.addEventListener('change', () => {
+    if (reduce.matches) {
+      observer.disconnect();
+      items.forEach(el => el.classList.remove('floaty-scroll-hidden'));
+    }
+  });
+});
+</script></body>
 </html>
