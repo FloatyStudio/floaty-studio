@@ -1925,14 +1925,10 @@ document.addEventListener('DOMContentLoaded', () => {
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
   if (reduce.matches || !('IntersectionObserver' in window)) return;
   const groups = [
-    ['#offer .container > h2, #offer .section-intro, .adults .container > h2, .adults .section-intro', 0],
-    ['.programme, .adult-card, .step, .pillar', 70],
-    ['.offer-link, .adult-price, .how-closing', 0],
-    ['.how .container > h2, .how .section-intro, .why .container > h2, .why .eyebrow', 0],
+        ['.programme, .adult-card, .step, .pillar', 70],
+    ['.offer-link, .how-closing', 0],
+    ['.why .eyebrow', 0],
     ['#mentor .mentor-copy > *, #mentor .photo-placeholder', 0],
-    ['#faq .container > h2, #faq .container > h3, #faq details', 0],
-    ['#contact .container > h2', 0],
-    ['#contact .contact-copy > *, #contact .contact-form > *', 0]
   ];
   const items = new Set();
   groups.forEach(([selector, delay]) => {
