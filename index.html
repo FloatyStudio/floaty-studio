@@ -784,8 +784,10 @@ main > section { scroll-margin-top: 0; min-width: 0; }
 <details><summary>Poznaj szczegóły</summary><p>Wybierz lekcje angielskiego online w parze. Zabierz bliską osobę i ćwiczcie razem w życzliwej atmosferze, rozwijając swobodę komunikacji i wzajemnie się motywując.</p></details>
 </article>
 </div>
-<p class="adult-price">Ceny zajęć od 125 zł.</p>
-<a class="button floaty-pulse" href="#contact">WYBIERZ SWOJE ZAJĘCIA</a></div>
+<div class="offer-link">
+<a class="button floaty-pulse" href="#contact">WYBIERZ SWOJE ZAJĘCIA</a>
+</div>
+<p class="adult-price">Ceny zajęć od 125 zł.</p></div>
 </section><section class="section how">
 <div class="container">
 <p class="eyebrow">JAK ZACZĄĆ?</p>
@@ -1966,5 +1968,27 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 });
-</script></body>
+</script>
+<style id="floaty-mobile-logo-adult-offer">
+/* Sekcja dla dorosłych: ten sam układ i odstępy co w ofercie dla młodzieży */
+.adults .offer-link { margin-top: 38px; text-align: left; }
+.adults .adult-price { margin: 28px 0 0; text-align: left; }
+
+/* Wyśrodkowanie logo w mobilnym pasku, bez zmian na komputerze */
+@media (max-width: 768px) {
+  header .navigation { align-items: center; }
+  header .brand-lockup {
+    align-self: center;
+    align-items: center;
+    margin-inline: auto;
+  }
+  header .brand-lockup .logo { text-align: center; }
+  header .brand-lockup .logo img {
+    display: block;
+    margin-inline: auto;
+    object-position: center;
+  }
+}
+</style>
+</body>
 </html>
